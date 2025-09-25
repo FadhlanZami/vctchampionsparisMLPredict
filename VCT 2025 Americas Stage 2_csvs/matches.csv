@@ -1,0 +1,43 @@
+date,match_id,time,team1,score1,team2,score2,score,winner,status,week,stage
+"Sat, July 19, 2025",509801,2:30 AM,C9,2,FUR,0,2-0,C9,Completed,Week 1,Group Stage
+"Sat, July 19, 2025",509802,4:40 AM,LEV,1,LOUD,2,1-2,LOUD,Completed,Week 1,Group Stage
+"Sun, July 20, 2025",509803,2:30 AM,EG,2,2G,1,2-1,EG,Completed,Week 1,Group Stage
+"Sun, July 20, 2025",509804,5:55 AM,MIBR,1,KRU,2,1-2,KRU,Completed,Week 1,Group Stage
+"Mon, July 21, 2025",509805,2:30 AM,100T,2,NRG,0,2-0,100T,Completed,Week 1,Group Stage
+"Mon, July 21, 2025",509806,4:30 AM,SEN,2,G2,1,2-1,SEN,Completed,Week 1,Group Stage
+"Sat, July 26, 2025",509807,2:30 AM,2G,0,G2,2,0-2,G2,Completed,Week 2,Group Stage
+"Sat, July 26, 2025",509808,4:40 AM,FUR,0,SEN,2,0-2,SEN,Completed,Week 2,Group Stage
+"Sun, July 27, 2025",509809,2:30 AM,100T,2,KRU,0,2-0,100T,Completed,Week 2,Group Stage
+"Sun, July 27, 2025",509810,4:30 AM,NRG,2,LOUD,0,2-0,NRG,Completed,Week 2,Group Stage
+"Mon, July 28, 2025",509811,2:30 AM,C9,2,EG,0,2-0,C9,Completed,Week 2,Group Stage
+"Mon, July 28, 2025",509812,4:55 AM,MIBR,0,LEV,2,0-2,LEV,Completed,Week 2,Group Stage
+"Sat, August 2, 2025",509813,2:30 AM,2G,2,FUR,1,2-1,2G,Completed,Week 3,Group Stage
+"Sat, August 2, 2025",509814,5:35 AM,LEV,1,NRG,2,1-2,NRG,Completed,Week 3,Group Stage
+"Sun, August 3, 2025",509815,2:30 AM,SEN,2,C9,0,2-0,SEN,Completed,Week 3,Group Stage
+"Sun, August 3, 2025",509816,4:45 AM,MIBR,2,100T,0,2-0,MIBR,Completed,Week 3,Group Stage
+"Mon, August 4, 2025",509817,2:30 AM,G2,2,EG,1,2-1,G2,Completed,Week 3,Group Stage
+"Mon, August 4, 2025",509818,5:45 AM,LOUD,1,KRU,2,1-2,KRU,Completed,Week 3,Group Stage
+"Sat, August 9, 2025",509819,2:30 AM,C9,2,2G,0,2-0,C9,Completed,Week 4,Group Stage
+"Sat, August 9, 2025",509820,4:30 AM,MIBR,0,NRG,2,0-2,NRG,Completed,Week 4,Group Stage
+"Sun, August 10, 2025",509821,2:30 AM,SEN,2,EG,0,2-0,SEN,Completed,Week 4,Group Stage
+"Sun, August 10, 2025",509822,4:45 AM,LEV,2,KRU,1,2-1,LEV,Completed,Week 4,Group Stage
+"Mon, August 11, 2025",509823,2:30 AM,FUR,0,G2,2,0-2,G2,Completed,Week 4,Group Stage
+"Mon, August 11, 2025",509824,4:30 AM,LOUD,1,100T,2,1-2,100T,Completed,Week 4,Group Stage
+"Sat, August 16, 2025",509825,2:30 AM,KRU,1,NRG,2,1-2,NRG,Completed,Week 5,Group Stage
+"Sat, August 16, 2025",509826,5:35 AM,100T,1,LEV,2,1-2,LEV,Completed,Week 5,Group Stage
+"Sun, August 17, 2025",509827,2:30 AM,FUR,0,EG,2,0-2,EG,Completed,Week 5,Group Stage
+"Sun, August 17, 2025",509829,4:50 AM,2G,1,SEN,2,1-2,SEN,Completed,Week 5,Group Stage
+"Mon, August 18, 2025",509830,2:30 AM,G2,2,C9,0,2-0,G2,Completed,Week 5,Group Stage
+"Mon, August 18, 2025",509831,5:00 AM,MIBR,2,LOUD,0,2-0,MIBR,Completed,Week 5,Group Stage
+"Fri, August 22, 2025",530902,2:30 AM,LEV,1,C9,2,1-2,C9,Completed,Upper Round 1,Playoffs
+"Fri, August 22, 2025",530903,6:15 AM,G2,2,100T,0,2-0,G2,Completed,Upper Round 1,Playoffs
+"Sat, August 23, 2025",530906,2:30 AM,SEN,2,C9,1,2-1,SEN,Completed,Upper Semifinals,Playoffs
+"Sat, August 23, 2025",530907,6:05 AM,NRG,1,G2,2,1-2,G2,Completed,Upper Semifinals,Playoffs
+"Sun, August 24, 2025",530904,2:30 AM,LEV,2,KRU,1,2-1,LEV,Completed,Lower Round 1,Playoffs
+"Sun, August 24, 2025",530905,5:55 AM,100T,2,EG,0,2-0,100T,Completed,Lower Round 1,Playoffs
+"Mon, August 25, 2025",530908,2:30 AM,NRG,2,LEV,0,2-0,NRG,Completed,Lower Round 2,Playoffs
+"Mon, August 25, 2025",530909,4:20 AM,C9,2,100T,0,2-0,C9,Completed,Lower Round 2,Playoffs
+"Sat, August 30, 2025",530910,2:30 AM,SEN,0,G2,2,0-2,G2,Completed,Upper Final,Playoffs
+"Sat, August 30, 2025",530911,5:00 AM,NRG,2,C9,1,2-1,NRG,Completed,Lower Round 3,Playoffs
+"Sun, August 31, 2025",530912,3:30 AM,SEN,1,NRG,3,1-3,NRG,Completed,Lower Final,Playoffs
+"Mon, September 1, 2025",530913,2:30 AM,G2,3,NRG,0,3-0,G2,Completed,Grand Final,Playoffs

@@ -1,0 +1,23 @@
+date,match_id,time,team1,score1,team2,score2,score,winner,status,week,stage
+"Wed, January 15, 2025",429381,10:30 PM,BBL,2,GX,1,2-1,BBL,Completed,Upper Round 1,Main Event
+"Thu, January 16, 2025",429380,2:00 AM,KC,2,NAVI,1,2-1,KC,Completed,Upper Round 1,Main Event
+"Thu, January 16, 2025",429379,10:30 PM,TL,2,KOI,1,2-1,TL,Completed,Upper Round 1,Main Event
+"Fri, January 17, 2025",429382,1:40 AM,APK,0,GM,2,0-2,GM,Completed,Upper Round 1,Main Event
+"Fri, January 17, 2025",429385,10:30 PM,FNC,1,BBL,2,1-2,BBL,Completed,Upper Quarterfinals,Main Event
+"Sat, January 18, 2025",429384,2:30 AM,VIT,2,KC,1,2-1,VIT,Completed,Upper Quarterfinals,Main Event
+"Wed, January 22, 2025",429383,10:30 PM,FUT,2,TL,0,2-0,FUT,Completed,Upper Quarterfinals,Main Event
+"Thu, January 23, 2025",429386,12:40 AM,TH,2,GM,1,2-1,TH,Completed,Upper Quarterfinals,Main Event
+"Thu, January 23, 2025",429393,10:30 PM,KC,1,GX,2,1-2,GX,Completed,Lower Round 1,Main Event
+"Fri, January 24, 2025",429392,2:00 AM,FNC,2,NAVI,1,2-1,FNC,Completed,Lower Round 1,Main Event
+"Fri, January 24, 2025",429394,10:30 PM,TL,2,APK,1,2-1,TL,Completed,Lower Round 1,Main Event
+"Sat, January 25, 2025",429391,1:40 AM,GM,2,KOI,1,2-1,GM,Completed,Lower Round 1,Main Event
+"Wed, January 29, 2025",429388,10:30 PM,BBL,0,TH,2,0-2,TH,Completed,Upper Semifinals,Main Event
+"Thu, January 30, 2025",429387,12:55 AM,FUT,0,VIT,2,0-2,VIT,Completed,Upper Semifinals,Main Event
+"Thu, January 30, 2025",429395,10:30 PM,GM,0,FNC,2,0-2,FNC,Completed,Lower Round 2,Main Event
+"Fri, January 31, 2025",429396,12:45 AM,GX,0,TL,2,0-2,TL,Completed,Lower Round 2,Main Event
+"Fri, January 31, 2025",429397,10:30 PM,FUT,2,FNC,0,2-0,FUT,Completed,Lower Round 3,Main Event
+"Sat, February 1, 2025",429398,12:45 AM,BBL,1,TL,2,1-2,TL,Completed,Lower Round 3,Main Event
+"Fri, February 7, 2025",429389,10:30 PM,VIT,2,TH,0,2-0,VIT,Completed,Upper Final,Main Event
+"Sat, February 8, 2025",429400,12:40 AM,FUT,1,TL,2,1-2,TL,Completed,Lower Round 4,Main Event
+"Sat, February 8, 2025",429401,10:30 PM,TH,0,TL,3,0-3,TL,Completed,Lower Final,Main Event
+"Sun, February 9, 2025",429390,10:30 PM,VIT,3,TL,2,3-2,VIT,Completed,Grand Final,Main Event

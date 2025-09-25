@@ -1,0 +1,1561 @@
+match_id,event_name,event_stage,match_date,team1,team2,score_overall,player_name,player_id,player_team,stat_type,agent,rating,acs,k,d,a,kd_diff,kast,adr,hs_percent,fk,fd,fk_fd_diff,map_name,map_winner
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,slowly,41739,TYLOO,overall,"Sova, Astra",,259,43,30,12,13,,,,,,,,
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Ninebody,3547,TYLOO,overall,"Killjoy, Jett",,195,32,35,10,-3,,,,,,,,
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,zjc,7135,TYLOO,overall,"Breach, Sova",,176,28,35,16,-7,,,,,,,,
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Eren,14444,TYLOO,overall,"Raze, Yoru",,164,29,37,9,-8,,,,,,,,
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,5CM,47101,TYLOO,overall,"Brimstone, Omen",,139,21,33,20,-12,,,,,,,,
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Rb,488,Titan Esports Club,overall,"Fade, Sova",,246,40,30,11,10,,,,,,,,
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Dynamite,42235,Titan Esports Club,overall,"Raze, Jett",,245,43,31,5,12,,,,,,,,
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Haodong,4720,Titan Esports Club,overall,"Brimstone, Omen",,206,32,28,29,4,,,,,,,,
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Abo,5011,Titan Esports Club,overall,"Killjoy, Cypher",,184,32,34,4,-2,,,,,,,,
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,B1ack,30526,Titan Esports Club,overall,"Breach, Kayo",,154,23,30,22,-7,,,,,,,,
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,slowly,41739,TYLOO,map,Sova,,238,20,16,5,4,,,,,,,Fracture,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,zjc,7135,TYLOO,map,Breach,,213,17,20,12,-3,,,,,,,Fracture,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Eren,14444,TYLOO,map,Raze,,194,17,20,6,-3,,,,,,,Fracture,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Ninebody,3547,TYLOO,map,Killjoy,,137,12,20,6,-8,,,,,,,Fracture,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,5CM,47101,TYLOO,map,Brimstone,,137,10,16,12,-6,,,,,,,Fracture,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Rb,488,Titan Esports Club,map,Fade,,293,25,16,8,9,,,,,,,Fracture,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Dynamite,42235,Titan Esports Club,map,Raze,,242,21,14,4,7,,,,,,,Fracture,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Abo,5011,Titan Esports Club,map,Killjoy,,218,21,17,1,4,,,,,,,Fracture,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Haodong,4720,Titan Esports Club,map,Brimstone,,171,14,15,21,-1,,,,,,,Fracture,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,B1ack,30526,Titan Esports Club,map,Breach,,143,11,14,12,-3,,,,,,,Fracture,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,slowly,41739,TYLOO,map,Astra,,280,23,14,7,9,,,,,,,Abyss,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Ninebody,3547,TYLOO,map,Jett,,253,20,15,4,5,,,,,,,Abyss,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,5CM,47101,TYLOO,map,Omen,,140,11,17,8,-6,,,,,,,Abyss,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,zjc,7135,TYLOO,map,Sova,,139,11,15,4,-4,,,,,,,Abyss,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Eren,14444,TYLOO,map,Yoru,,134,12,17,3,-5,,,,,,,Abyss,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Dynamite,42235,Titan Esports Club,map,Jett,,247,22,17,1,5,,,,,,,Abyss,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Haodong,4720,Titan Esports Club,map,Omen,,241,18,13,8,5,,,,,,,Abyss,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Rb,488,Titan Esports Club,map,Sova,,199,15,14,3,1,,,,,,,Abyss,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,B1ack,30526,Titan Esports Club,map,Kayo,,165,12,16,10,-4,,,,,,,Abyss,Titan Esports Club
+430838,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 04:00:00,TYL,TEC,0 - 2,Abo,5011,Titan Esports Club,map,Cypher,,150,11,17,3,-6,,,,,,,Abyss,Titan Esports Club
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,happywei,37927,Xi Lai Gaming,overall,"Omen, Cypher",,260,43,29,16,14,,,,,,,,
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Rarga,22047,Xi Lai Gaming,overall,"Neon, Raze",,241,36,35,9,1,,,,,,,,
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,coconut,12365,Xi Lai Gaming,overall,"Sova, Omen",,204,34,25,16,9,,,,,,,,
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Viva,36415,Xi Lai Gaming,overall,"Cypher, Viper",,203,34,27,18,7,,,,,,,,
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,YOU,4710,Xi Lai Gaming,overall,"Breach, Skye",,159,25,29,19,-4,,,,,,,,
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Spring,14125,Wolves Esports,overall,Raze,,264,40,35,7,5,,,,,,,,
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Juicy,7426,Wolves Esports,overall,Omen,,204,33,30,15,3,,,,,,,,
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Lysoar,37489,Wolves Esports,overall,Vyse,,191,27,39,13,-12,,,,,,,,
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,SiuFatBB,7849,Wolves Esports,overall,"Fade, Skye",,145,23,35,19,-12,,,,,,,,
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Yuicaw,11218,Wolves Esports,overall,"Breach, Cypher",,138,22,33,12,-11,,,,,,,,
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,happywei,37927,Xi Lai Gaming,map,Omen,,272,24,17,10,7,,,,,,,Lotus,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Rarga,22047,Xi Lai Gaming,map,Neon,,231,19,20,3,-1,,,,,,,Lotus,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Viva,36415,Xi Lai Gaming,map,Cypher,,204,17,16,12,1,,,,,,,Lotus,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,coconut,12365,Xi Lai Gaming,map,Sova,,185,15,16,9,-1,,,,,,,Lotus,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,YOU,4710,Xi Lai Gaming,map,Breach,,167,14,17,12,-3,,,,,,,Lotus,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Spring,14125,Wolves Esports,map,Raze,,339,29,18,4,11,,,,,,,Lotus,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Lysoar,37489,Wolves Esports,map,Vyse,,260,20,19,7,1,,,,,,,Lotus,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Juicy,7426,Wolves Esports,map,Omen,,164,14,16,9,-2,,,,,,,Lotus,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Yuicaw,11218,Wolves Esports,map,Breach,,146,12,17,8,-5,,,,,,,Lotus,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,SiuFatBB,7849,Wolves Esports,map,Fade,,133,11,19,8,-8,,,,,,,Lotus,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Rarga,22047,Xi Lai Gaming,map,Raze,,250,17,15,6,2,,,,,,,Split,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,happywei,37927,Xi Lai Gaming,map,Cypher,,248,19,12,6,7,,,,,,,Split,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,coconut,12365,Xi Lai Gaming,map,Omen,,222,19,9,7,10,,,,,,,Split,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Viva,36415,Xi Lai Gaming,map,Viper,,201,17,11,6,6,,,,,,,Split,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,YOU,4710,Xi Lai Gaming,map,Skye,,150,11,12,7,-1,,,,,,,Split,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Juicy,7426,Wolves Esports,map,Omen,,244,19,14,6,5,,,,,,,Split,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Spring,14125,Wolves Esports,map,Raze,,188,11,17,3,-6,,,,,,,Split,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,SiuFatBB,7849,Wolves Esports,map,Skye,,157,12,16,11,-4,,,,,,,Split,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Yuicaw,11218,Wolves Esports,map,Cypher,,129,10,16,4,-6,,,,,,,Split,Xi Lai Gaming
+430837,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-11 06:35:00,XLG,WOL,2 - 0,Lysoar,37489,Wolves Esports,map,Vyse,,122,7,20,6,-13,,,,,,,Split,Xi Lai Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,stew,16924,JD Mall JDG Esports(JDG Esports),overall,"Jett, Neon",,240,58,46,13,12,,,,,,,,
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Z1yan,41029,JD Mall JDG Esports(JDG Esports),overall,"Astra, Cypher",,224,52,50,14,2,,,,,,,,
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,jkuro,3519,JD Mall JDG Esports(JDG Esports),overall,"Yoru, Omen, Brimstone",,204,43,54,20,-11,,,,,,,,
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Babyblue,15302,JD Mall JDG Esports(JDG Esports),overall,"Sova, Deadlock",,174,40,49,15,-9,,,,,,,,
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,MrCANI,37674,JD Mall JDG Esports(JDG Esports),overall,"Omen, Breach, Skye",,110,26,50,16,-24,,,,,,,,
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,SpiritZ1,31753,Dragon Ranger Gaming,overall,"Sova, Deadlock",,259,62,40,19,22,,,,,,,,
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,TvirusLuke,7841,Dragon Ranger Gaming,overall,"Jett, Raze",,215,49,47,13,2,,,,,,,,
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,vo0kashu,3741,Dragon Ranger Gaming,overall,"Omen, Cypher, Vyse",,212,50,43,11,7,,,,,,,,
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Nicc,11524,Dragon Ranger Gaming,overall,"Kayo, Breach",,192,43,41,42,2,,,,,,,,
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Flex1n,4705,Dragon Ranger Gaming,overall,"Astra, Omen, Brimstone",,191,45,49,19,-4,,,,,,,,
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,stew,16924,JD Mall JDG Esports(JDG Esports),map,Jett,,215,15,14,1,1,,,,,,,Abyss,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Babyblue,15302,JD Mall JDG Esports(JDG Esports),map,Sova,,213,14,14,6,0,,,,,,,Abyss,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,jkuro,3519,JD Mall JDG Esports(JDG Esports),map,Yoru,,167,9,18,7,-9,,,,,,,Abyss,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Z1yan,41029,JD Mall JDG Esports(JDG Esports),map,Astra,,157,9,15,4,-6,,,,,,,Abyss,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,MrCANI,37674,JD Mall JDG Esports(JDG Esports),map,Omen,,100,6,16,3,-10,,,,,,,Abyss,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,vo0kashu,3741,Dragon Ranger Gaming,map,Omen,,302,21,9,5,12,,,,,,,Abyss,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,SpiritZ1,31753,Dragon Ranger Gaming,map,Sova,,256,17,11,3,6,,,,,,,Abyss,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Flex1n,4705,Dragon Ranger Gaming,map,Astra,,241,16,14,4,2,,,,,,,Abyss,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,TvirusLuke,7841,Dragon Ranger Gaming,map,Jett,,192,12,12,2,0,,,,,,,Abyss,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Nicc,11524,Dragon Ranger Gaming,map,Kayo,,168,11,8,11,3,,,,,,,Abyss,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Z1yan,41029,JD Mall JDG Esports(JDG Esports),map,Cypher,,312,30,20,7,10,,,,,,,Haven,JD Mall JDG Esports(JDG Esports)
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,stew,16924,JD Mall JDG Esports(JDG Esports),map,Neon,,264,27,17,6,10,,,,,,,Haven,JD Mall JDG Esports(JDG Esports)
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Babyblue,15302,JD Mall JDG Esports(JDG Esports),map,Sova,,191,19,19,6,0,,,,,,,Haven,JD Mall JDG Esports(JDG Esports)
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,MrCANI,37674,JD Mall JDG Esports(JDG Esports),map,Breach,,154,15,19,9,-4,,,,,,,Haven,JD Mall JDG Esports(JDG Esports)
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,jkuro,3519,JD Mall JDG Esports(JDG Esports),map,Omen,,153,15,21,7,-6,,,,,,,Haven,JD Mall JDG Esports(JDG Esports)
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,SpiritZ1,31753,Dragon Ranger Gaming,map,Sova,,248,23,20,13,3,,,,,,,Haven,JD Mall JDG Esports(JDG Esports)
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,TvirusLuke,7841,Dragon Ranger Gaming,map,Jett,,210,20,25,7,-5,,,,,,,Haven,JD Mall JDG Esports(JDG Esports)
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Flex1n,4705,Dragon Ranger Gaming,map,Omen,,198,20,20,7,0,,,,,,,Haven,JD Mall JDG Esports(JDG Esports)
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Nicc,11524,Dragon Ranger Gaming,map,Breach,,193,18,20,16,-2,,,,,,,Haven,JD Mall JDG Esports(JDG Esports)
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,vo0kashu,3741,Dragon Ranger Gaming,map,Cypher,,143,15,21,3,-6,,,,,,,Haven,JD Mall JDG Esports(JDG Esports)
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,jkuro,3519,JD Mall JDG Esports(JDG Esports),map,Brimstone,,293,19,15,6,4,,,,,,,Bind,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,stew,16924,JD Mall JDG Esports(JDG Esports),map,Neon,,242,16,15,6,1,,,,,,,Bind,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Z1yan,41029,JD Mall JDG Esports(JDG Esports),map,Cypher,,203,13,15,3,-2,,,,,,,Bind,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Babyblue,15302,JD Mall JDG Esports(JDG Esports),map,Deadlock,,117,7,16,3,-9,,,,,,,Bind,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,MrCANI,37674,JD Mall JDG Esports(JDG Esports),map,Skye,,75,5,15,4,-10,,,,,,,Bind,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,SpiritZ1,31753,Dragon Ranger Gaming,map,Deadlock,,273,22,9,3,13,,,,,,,Bind,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,TvirusLuke,7841,Dragon Ranger Gaming,map,Raze,,242,17,10,4,7,,,,,,,Bind,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Nicc,11524,Dragon Ranger Gaming,map,Kayo,,214,14,13,15,1,,,,,,,Bind,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,vo0kashu,3741,Dragon Ranger Gaming,map,Vyse,,191,14,13,3,1,,,,,,,Bind,Dragon Ranger Gaming
+430839,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 04:00:00,JD Mall JDG Esports(JDG Esports),DRG,1 - 2,Flex1n,4705,Dragon Ranger Gaming,map,Brimstone,,135,9,15,8,-6,,,,,,,Bind,Dragon Ranger Gaming
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,deLb,10821,All Gamers,overall,"Yoru, Vyse",,234,32,31,5,1,,,,,,,,
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,K1ra,46748,All Gamers,overall,"Jett, Raze",,206,25,35,7,-10,,,,,,,,
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,Lsn,50080,All Gamers,overall,"Astra, Kayo",,148,23,30,14,-7,,,,,,,,
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,monk,14431,All Gamers,overall,"Sova, Gekko",,132,16,28,13,-12,,,,,,,,
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,nizhaoTZH,4880,All Gamers,overall,"Omen, Brimstone",,131,13,31,14,-18,,,,,,,,
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,Ezeir,46460,Nova Esports,overall,"Astra, Brimstone",,278,38,20,21,18,,,,,,,,
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,SWERL,1209,Nova Esports,overall,"Jett, Raze",,272,33,25,10,8,,,,,,,,
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,CB,39697,Nova Esports,overall,"Sova, Deadlock",,228,32,21,19,11,,,,,,,,
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,GuanG,41054,Nova Esports,overall,"Cypher, Vyse",,227,30,20,10,10,,,,,,,,
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,o0o0o,4402,Nova Esports,overall,"Kayo, Skye",,173,22,23,25,-1,,,,,,,,
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,deLb,10821,All Gamers,map,Yoru,,250,20,17,3,3,,,,,,,Abyss,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,K1ra,46748,All Gamers,map,Jett,,225,16,19,4,-3,,,,,,,Abyss,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,Lsn,50080,All Gamers,map,Astra,,197,17,16,6,1,,,,,,,Abyss,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,monk,14431,All Gamers,map,Sova,,170,10,14,10,-4,,,,,,,Abyss,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,nizhaoTZH,4880,All Gamers,map,Omen,,113,7,16,6,-9,,,,,,,Abyss,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,CB,39697,Nova Esports,map,Sova,,256,19,15,10,4,,,,,,,Abyss,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,Ezeir,46460,Nova Esports,map,Astra,,235,17,13,16,4,,,,,,,Abyss,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,SWERL,1209,Nova Esports,map,Jett,,212,16,17,1,-1,,,,,,,Abyss,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,o0o0o,4402,Nova Esports,map,Kayo,,199,15,14,15,1,,,,,,,Abyss,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,GuanG,41054,Nova Esports,map,Cypher,,198,15,11,7,4,,,,,,,Abyss,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,deLb,10821,All Gamers,map,Vyse,,217,12,14,2,-2,,,,,,,Bind,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,K1ra,46748,All Gamers,map,Raze,,187,9,16,3,-7,,,,,,,Bind,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,nizhaoTZH,4880,All Gamers,map,Brimstone,,149,6,15,8,-9,,,,,,,Bind,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,Lsn,50080,All Gamers,map,Kayo,,98,6,14,8,-8,,,,,,,Bind,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,monk,14431,All Gamers,map,Gekko,,94,6,14,3,-8,,,,,,,Bind,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,SWERL,1209,Nova Esports,map,Raze,,331,17,8,9,9,,,,,,,Bind,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,Ezeir,46460,Nova Esports,map,Brimstone,,321,21,7,5,14,,,,,,,Bind,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,GuanG,41054,Nova Esports,map,Vyse,,256,15,9,3,6,,,,,,,Bind,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,CB,39697,Nova Esports,map,Deadlock,,200,13,6,9,7,,,,,,,Bind,Nova Esports
+430840,VCT 2025: China Kickoff,"Main Event: 
+						Upper Round 1",2025-01-12 07:25:00,AG,Nova Esports,0 - 2,o0o0o,4402,Nova Esports,map,Skye,,146,7,9,10,-2,,,,,,,Bind,Nova Esports
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,AAAAY,19530,FunPlus Phoenix,overall,"Gekko, Fade",,231,53,39,13,14,,,,,,,,
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,yosemite,6022,FunPlus Phoenix,overall,Viper,,218,46,41,23,5,,,,,,,,
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Life,3028,FunPlus Phoenix,overall,"Yoru, Phoenix",,213,49,44,15,5,,,,,,,,
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Autumn,872,FunPlus Phoenix,overall,"Omen, Vyse, Cypher",,181,40,41,13,-1,,,,,,,,
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,BerLIN,7857,FunPlus Phoenix,overall,Astra,,173,37,44,22,-7,,,,,,,,
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,B1ack,30526,Titan Esports Club,overall,"Kayo, Breach",,233,50,41,40,9,,,,,,,,
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Abo,5011,Titan Esports Club,overall,"Cypher, Killjoy",,228,53,48,6,5,,,,,,,,
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Haodong,4720,Titan Esports Club,overall,"Omen, Brimstone, Astra",,183,42,44,27,-2,,,,,,,,
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Dynamite,42235,Titan Esports Club,overall,"Jett, Neon",,158,32,48,15,-16,,,,,,,,
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Rb,488,Titan Esports Club,overall,"Sova, Tejo",,154,32,44,20,-12,,,,,,,,
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,yosemite,6022,FunPlus Phoenix,map,Viper,,248,19,18,9,1,,,,,,,Abyss,Titan Esports Club
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,AAAAY,19530,FunPlus Phoenix,map,Gekko,,199,16,17,2,-1,,,,,,,Abyss,Titan Esports Club
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,BerLIN,7857,FunPlus Phoenix,map,Astra,,184,14,20,4,-6,,,,,,,Abyss,Titan Esports Club
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Life,3028,FunPlus Phoenix,map,Yoru,,183,17,19,3,-2,,,,,,,Abyss,Titan Esports Club
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Autumn,872,FunPlus Phoenix,map,Omen,,95,8,20,5,-12,,,,,,,Abyss,Titan Esports Club
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,B1ack,30526,Titan Esports Club,map,Kayo,,291,24,12,18,12,,,,,,,Abyss,Titan Esports Club
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Abo,5011,Titan Esports Club,map,Cypher,,240,23,17,2,6,,,,,,,Abyss,Titan Esports Club
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Dynamite,42235,Titan Esports Club,map,Jett,,204,17,18,6,-1,,,,,,,Abyss,Titan Esports Club
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Rb,488,Titan Esports Club,map,Sova,,188,15,14,9,1,,,,,,,Abyss,Titan Esports Club
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Haodong,4720,Titan Esports Club,map,Omen,,170,15,13,10,2,,,,,,,Abyss,Titan Esports Club
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,yosemite,6022,FunPlus Phoenix,map,Viper,,280,18,12,13,6,,,,,,,Fracture,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,AAAAY,19530,FunPlus Phoenix,map,Fade,,239,17,12,6,5,,,,,,,Fracture,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,BerLIN,7857,FunPlus Phoenix,map,Astra,,217,16,12,11,4,,,,,,,Fracture,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Autumn,872,FunPlus Phoenix,map,Vyse,,212,15,11,8,4,,,,,,,Fracture,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Life,3028,FunPlus Phoenix,map,Phoenix,,201,16,13,5,3,,,,,,,Fracture,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Haodong,4720,Titan Esports Club,map,Brimstone,,230,17,18,11,-1,,,,,,,Fracture,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Abo,5011,Titan Esports Club,map,Killjoy,,213,16,15,3,1,,,,,,,Fracture,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,B1ack,30526,Titan Esports Club,map,Breach,,180,11,16,13,-5,,,,,,,Fracture,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Rb,488,Titan Esports Club,map,Tejo,,161,11,16,6,-5,,,,,,,Fracture,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Dynamite,42235,Titan Esports Club,map,Neon,,132,5,17,7,-12,,,,,,,Fracture,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Life,3028,FunPlus Phoenix,map,Phoenix,,256,16,12,7,4,,,,,,,Pearl,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,AAAAY,19530,FunPlus Phoenix,map,Fade,,255,20,10,5,10,,,,,,,Pearl,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Autumn,872,FunPlus Phoenix,map,Cypher,,236,17,10,0,7,,,,,,,Pearl,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,yosemite,6022,FunPlus Phoenix,map,Viper,,127,9,11,1,-2,,,,,,,Pearl,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,BerLIN,7857,FunPlus Phoenix,map,Astra,,119,7,12,7,-5,,,,,,,Pearl,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Abo,5011,Titan Esports Club,map,Killjoy,,232,14,16,1,-2,,,,,,,Pearl,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,B1ack,30526,Titan Esports Club,map,Kayo,,229,15,13,9,2,,,,,,,Pearl,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Haodong,4720,Titan Esports Club,map,Astra,,149,10,13,6,-3,,,,,,,Pearl,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Dynamite,42235,Titan Esports Club,map,Jett,,139,10,13,2,-3,,,,,,,Pearl,FunPlus Phoenix
+430842,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 04:00:00,FPX,TEC,2 - 1,Rb,488,Titan Esports Club,map,Sova,,113,6,14,5,-8,,,,,,,Pearl,FunPlus Phoenix
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,whzy,4885,Bilibili Gaming,overall,"Neon, Raze, Yoru",,235,59,53,19,6,,,,,,,,
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,nephh,10698,Bilibili Gaming,overall,"Viper, Omen",,216,51,48,31,3,,,,,,,,
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,rushia,48878,Bilibili Gaming,overall,"Omen, Harbor",,174,43,43,24,0,,,,,,,,
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Knight,4774,Bilibili Gaming,overall,"Sova, Fade",,165,40,50,21,-10,,,,,,,,
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Levius,40845,Bilibili Gaming,overall,"Killjoy, Vyse",,163,46,46,10,0,,,,,,,,
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Rarga,22047,Xi Lai Gaming,overall,"Neon, Jett",,279,70,51,5,19,,,,,,,,
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,happywei,37927,Xi Lai Gaming,overall,"Omen, Cypher",,200,52,50,20,2,,,,,,,,
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,coconut,12365,Xi Lai Gaming,overall,Sova,,193,47,43,21,4,,,,,,,,
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,YOU,4710,Xi Lai Gaming,overall,"Breach, Kayo",,170,40,47,40,-7,,,,,,,,
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Viva,36415,Xi Lai Gaming,overall,"Cypher, Omen",,135,31,48,21,-17,,,,,,,,
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,nephh,10698,Bilibili Gaming,map,Viper,,268,21,18,13,3,,,,,,,Haven,Xi Lai Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Knight,4774,Bilibili Gaming,map,Sova,,195,14,19,6,-5,,,,,,,Haven,Xi Lai Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,rushia,48878,Bilibili Gaming,map,Omen,,176,16,16,9,0,,,,,,,Haven,Xi Lai Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Levius,40845,Bilibili Gaming,map,Killjoy,,161,15,19,4,-4,,,,,,,Haven,Xi Lai Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,whzy,4885,Bilibili Gaming,map,Neon,,142,13,18,8,-5,,,,,,,Haven,Xi Lai Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,happywei,37927,Xi Lai Gaming,map,Omen,,261,22,16,11,6,,,,,,,Haven,Xi Lai Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Rarga,22047,Xi Lai Gaming,map,Neon,,260,23,20,1,3,,,,,,,Haven,Xi Lai Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,YOU,4710,Xi Lai Gaming,map,Breach,,215,17,13,18,4,,,,,,,Haven,Xi Lai Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,coconut,12365,Xi Lai Gaming,map,Sova,,212,16,14,13,2,,,,,,,Haven,Xi Lai Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Viva,36415,Xi Lai Gaming,map,Cypher,,133,12,16,10,-4,,,,,,,Haven,Xi Lai Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,nephh,10698,Bilibili Gaming,map,Viper,,223,18,14,7,4,,,,,,,Lotus,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,whzy,4885,Bilibili Gaming,map,Raze,,217,16,19,6,-3,,,,,,,Lotus,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Levius,40845,Bilibili Gaming,map,Killjoy,,171,17,13,3,4,,,,,,,Lotus,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Knight,4774,Bilibili Gaming,map,Fade,,158,13,15,7,-2,,,,,,,Lotus,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,rushia,48878,Bilibili Gaming,map,Omen,,157,12,13,7,-1,,,,,,,Lotus,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Rarga,22047,Xi Lai Gaming,map,Neon,,316,26,15,2,11,,,,,,,Lotus,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,happywei,37927,Xi Lai Gaming,map,Omen,,159,14,16,6,-2,,,,,,,Lotus,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,coconut,12365,Xi Lai Gaming,map,Sova,,151,14,13,1,1,,,,,,,Lotus,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Viva,36415,Xi Lai Gaming,map,Cypher,,140,10,16,4,-6,,,,,,,Lotus,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,YOU,4710,Xi Lai Gaming,map,Breach,,118,10,16,9,-6,,,,,,,Lotus,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,whzy,4885,Bilibili Gaming,map,Yoru,,345,30,16,5,14,,,,,,,Abyss,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,rushia,48878,Bilibili Gaming,map,Harbor,,188,15,14,8,1,,,,,,,Abyss,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,nephh,10698,Bilibili Gaming,map,Omen,,157,12,16,11,-4,,,,,,,Abyss,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Levius,40845,Bilibili Gaming,map,Vyse,,157,14,14,3,0,,,,,,,Abyss,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Knight,4774,Bilibili Gaming,map,Sova,,143,13,16,8,-3,,,,,,,Abyss,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Rarga,22047,Xi Lai Gaming,map,Jett,,261,21,16,2,5,,,,,,,Abyss,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,coconut,12365,Xi Lai Gaming,map,Sova,,215,17,16,7,1,,,,,,,Abyss,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,happywei,37927,Xi Lai Gaming,map,Cypher,,180,16,18,3,-2,,,,,,,Abyss,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,YOU,4710,Xi Lai Gaming,map,Kayo,,178,13,18,13,-5,,,,,,,Abyss,Bilibili Gaming
+430841,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-16 07:20:00,BLG,XLG,2 - 1,Viva,36415,Xi Lai Gaming,map,Omen,,131,9,16,7,-7,,,,,,,Abyss,Bilibili Gaming
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,Kai,37494,Trace Esports,overall,"Neon, Jett",,243,35,31,8,4,,,,,,,,
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,FengF,4770,Trace Esports,overall,"Yoru, Cypher",,241,38,24,4,14,,,,,,,,
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,Biank,3021,Trace Esports,overall,Sova,,240,34,27,16,7,,,,,,,,
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,LuoK1ng,3045,Trace Esports,overall,Astra,,212,31,22,28,9,,,,,,,,
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,heybay,4712,Trace Esports,overall,"Killjoy, Kayo",,163,24,23,17,1,,,,,,,,
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,Nicc,11524,Dragon Ranger Gaming,overall,Kayo,,234,35,29,14,6,,,,,,,,
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,Flex1n,4705,Dragon Ranger Gaming,overall,Astra,,197,29,28,16,1,,,,,,,,
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,TvirusLuke,7841,Dragon Ranger Gaming,overall,Jett,,180,25,36,6,-11,,,,,,,,
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,vo0kashu,3741,Dragon Ranger Gaming,overall,"Killjoy, Omen",,154,22,35,6,-13,,,,,,,,
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,SpiritZ1,31753,Dragon Ranger Gaming,overall,"Fade, Sova",,116,16,34,15,-18,,,,,,,,
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,FengF,4770,Trace Esports,map,Yoru,,328,27,12,3,15,,,,,,,Pearl,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,Biank,3021,Trace Esports,map,Sova,,271,20,13,8,7,,,,,,,Pearl,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,Kai,37494,Trace Esports,map,Neon,,249,19,14,6,5,,,,,,,Pearl,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,heybay,4712,Trace Esports,map,Killjoy,,146,11,13,4,-2,,,,,,,Pearl,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,LuoK1ng,3045,Trace Esports,map,Astra,,127,9,14,19,-5,,,,,,,Pearl,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,Nicc,11524,Dragon Ranger Gaming,map,Kayo,,256,20,15,8,5,,,,,,,Pearl,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,TvirusLuke,7841,Dragon Ranger Gaming,map,Jett,,236,17,18,4,-1,,,,,,,Pearl,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,Flex1n,4705,Dragon Ranger Gaming,map,Astra,,222,16,15,11,1,,,,,,,Pearl,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,vo0kashu,3741,Dragon Ranger Gaming,map,Killjoy,,110,7,19,2,-12,,,,,,,Pearl,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,SpiritZ1,31753,Dragon Ranger Gaming,map,Fade,,85,6,19,7,-13,,,,,,,Pearl,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,LuoK1ng,3045,Trace Esports,map,Astra,,296,22,8,9,14,,,,,,,Abyss,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,Kai,37494,Trace Esports,map,Jett,,237,16,17,2,-1,,,,,,,Abyss,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,Biank,3021,Trace Esports,map,Sova,,208,14,14,8,0,,,,,,,Abyss,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,heybay,4712,Trace Esports,map,Kayo,,180,13,10,13,3,,,,,,,Abyss,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,FengF,4770,Trace Esports,map,Cypher,,153,11,12,1,-1,,,,,,,Abyss,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,Nicc,11524,Dragon Ranger Gaming,map,Kayo,,212,15,14,6,1,,,,,,,Abyss,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,vo0kashu,3741,Dragon Ranger Gaming,map,Omen,,197,15,16,4,-1,,,,,,,Abyss,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,Flex1n,4705,Dragon Ranger Gaming,map,Astra,,172,13,13,5,0,,,,,,,Abyss,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,SpiritZ1,31753,Dragon Ranger Gaming,map,Sova,,146,10,15,8,-5,,,,,,,Abyss,Trace Esports
+430843,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 04:00:00,TE,DRG,2 - 0,TvirusLuke,7841,Dragon Ranger Gaming,map,Jett,,124,8,18,2,-10,,,,,,,Abyss,Trace Esports
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,ZmjjKK,3520,EDward Gaming,overall,"Raze, Neon",,305,49,31,10,18,,,,,,,,
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,CHICHOO,15559,EDward Gaming,overall,"Viper, Killjoy",,211,33,27,10,6,,,,,,,,
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,S1Mon,13768,EDward Gaming,overall,"Tejo, Breach",,209,27,32,29,-5,,,,,,,,
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,Smoggy,4742,EDward Gaming,overall,"Omen, Brimstone",,183,31,31,20,0,,,,,,,,
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,nobody,3017,EDward Gaming,overall,"Skye, Fade",,171,26,30,11,-4,,,,,,,,
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,CB,39697,Nova Esports,overall,"Deadlock, Neon",,257,39,35,12,4,,,,,,,,
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,GuanG,41054,Nova Esports,overall,"Vyse, Cypher",,232,40,29,4,11,,,,,,,,
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,Ezeir,46460,Nova Esports,overall,"Astra, Brimstone",,219,27,35,25,-8,,,,,,,,
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,SWERL,1209,Nova Esports,overall,Raze,,200,31,34,6,-3,,,,,,,,
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,o0o0o,4402,Nova Esports,overall,"Skye, Breach",,96,14,33,17,-19,,,,,,,,
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,ZmjjKK,3520,EDward Gaming,map,Raze,,338,27,14,3,13,,,,,,,Split,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,CHICHOO,15559,EDward Gaming,map,Viper,,229,17,14,5,3,,,,,,,Split,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,S1Mon,13768,EDward Gaming,map,Tejo,,226,14,17,12,-3,,,,,,,Split,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,Smoggy,4742,EDward Gaming,map,Omen,,148,13,16,7,-3,,,,,,,Split,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,nobody,3017,EDward Gaming,map,Skye,,146,10,16,5,-6,,,,,,,Split,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,CB,39697,Nova Esports,map,Deadlock,,322,24,18,7,6,,,,,,,Split,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,GuanG,41054,Nova Esports,map,Vyse,,239,21,14,1,7,,,,,,,Split,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,SWERL,1209,Nova Esports,map,Raze,,217,16,16,3,0,,,,,,,Split,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,Ezeir,46460,Nova Esports,map,Astra,,210,11,17,13,-6,,,,,,,Split,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,o0o0o,4402,Nova Esports,map,Skye,,90,5,16,10,-11,,,,,,,Split,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,ZmjjKK,3520,EDward Gaming,map,Neon,,272,22,17,7,5,,,,,,,Fracture,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,Smoggy,4742,EDward Gaming,map,Brimstone,,218,18,15,13,3,,,,,,,Fracture,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,nobody,3017,EDward Gaming,map,Fade,,195,16,14,6,2,,,,,,,Fracture,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,CHICHOO,15559,EDward Gaming,map,Killjoy,,193,16,13,5,3,,,,,,,Fracture,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,S1Mon,13768,EDward Gaming,map,Breach,,192,13,15,17,-2,,,,,,,Fracture,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,Ezeir,46460,Nova Esports,map,Brimstone,,228,16,18,12,-2,,,,,,,Fracture,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,GuanG,41054,Nova Esports,map,Cypher,,224,19,15,3,4,,,,,,,Fracture,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,CB,39697,Nova Esports,map,Neon,,192,15,17,5,-2,,,,,,,Fracture,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,SWERL,1209,Nova Esports,map,Raze,,182,15,18,3,-3,,,,,,,Fracture,EDward Gaming
+430844,VCT 2025: China Kickoff,"Main Event: 
+						Upper Quarterfinals",2025-01-17 06:10:00,EDG,Nova Esports,2 - 0,o0o0o,4402,Nova Esports,map,Breach,,102,9,17,7,-8,,,,,,,Fracture,EDward Gaming
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Haodong,4720,Titan Esports Club,overall,"Brimstone, Omen",,214,28,27,19,1,,,,,,,,
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Rb,488,Titan Esports Club,overall,"Fade, Sova",,202,27,31,8,-4,,,,,,,,
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,B1ack,30526,Titan Esports Club,overall,"Breach, Kayo",,160,21,30,18,-9,,,,,,,,
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Dynamite,42235,Titan Esports Club,overall,"Raze, Jett",,146,19,35,4,-16,,,,,,,,
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Abo,5011,Titan Esports Club,overall,"Killjoy, Cypher",,134,17,31,6,-14,,,,,,,,
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,stew,16924,JD Mall JDG Esports(JDG Esports),overall,"Neon, Jett",,293,41,18,5,23,,,,,,,,
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,jkuro,3519,JD Mall JDG Esports(JDG Esports),overall,"Brimstone, Omen",,261,34,24,21,10,,,,,,,,
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Z1yan,41029,JD Mall JDG Esports(JDG Esports),overall,"Vyse, Astra",,199,28,19,10,9,,,,,,,,
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Babyblue,15302,JD Mall JDG Esports(JDG Esports),overall,"Tejo, Sova",,189,29,24,8,5,,,,,,,,
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,MrCANI,37674,JD Mall JDG Esports(JDG Esports),overall,"Breach, Kayo",,171,22,27,17,-5,,,,,,,,
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Haodong,4720,Titan Esports Club,map,Brimstone,,256,20,13,13,7,,,,,,,Fracture,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Rb,488,Titan Esports Club,map,Fade,,221,17,18,8,-1,,,,,,,Fracture,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,B1ack,30526,Titan Esports Club,map,Breach,,221,17,16,11,1,,,,,,,Fracture,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Abo,5011,Titan Esports Club,map,Killjoy,,155,11,18,4,-7,,,,,,,Fracture,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Dynamite,42235,Titan Esports Club,map,Raze,,153,11,21,3,-10,,,,,,,Fracture,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,stew,16924,JD Mall JDG Esports(JDG Esports),map,Neon,,254,21,12,4,9,,,,,,,Fracture,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,jkuro,3519,JD Mall JDG Esports(JDG Esports),map,Brimstone,,243,18,15,10,3,,,,,,,Fracture,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Z1yan,41029,JD Mall JDG Esports(JDG Esports),map,Vyse,,240,19,15,7,4,,,,,,,Fracture,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Babyblue,15302,JD Mall JDG Esports(JDG Esports),map,Tejo,,177,15,17,3,-2,,,,,,,Fracture,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,MrCANI,37674,JD Mall JDG Esports(JDG Esports),map,Breach,,157,13,17,4,-4,,,,,,,Fracture,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Rb,488,Titan Esports Club,map,Sova,,183,10,13,0,-3,,,,,,,Abyss,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Haodong,4720,Titan Esports Club,map,Omen,,171,8,14,6,-6,,,,,,,Abyss,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Dynamite,42235,Titan Esports Club,map,Jett,,138,8,14,1,-6,,,,,,,Abyss,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Abo,5011,Titan Esports Club,map,Cypher,,113,6,13,2,-7,,,,,,,Abyss,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,B1ack,30526,Titan Esports Club,map,Kayo,,98,4,14,7,-10,,,,,,,Abyss,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,stew,16924,JD Mall JDG Esports(JDG Esports),map,Jett,,332,20,6,1,14,,,,,,,Abyss,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,jkuro,3519,JD Mall JDG Esports(JDG Esports),map,Omen,,279,16,9,11,7,,,,,,,Abyss,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Babyblue,15302,JD Mall JDG Esports(JDG Esports),map,Sova,,201,14,7,5,7,,,,,,,Abyss,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,MrCANI,37674,JD Mall JDG Esports(JDG Esports),map,Kayo,,184,9,10,13,-1,,,,,,,Abyss,JD Mall JDG Esports(JDG Esports)
+430851,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 04:00:00,TEC,JD Mall JDG Esports(JDG Esports),0 - 2,Z1yan,41029,JD Mall JDG Esports(JDG Esports),map,Astra,,157,9,4,3,5,,,,,,,Abyss,JD Mall JDG Esports(JDG Esports)
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,happywei,37927,Xi Lai Gaming,overall,"Cypher, Viper, Omen",,265,49,29,17,20,,,,,,,,
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,Rarga,22047,Xi Lai Gaming,overall,"Jett, Raze, Neon",,230,42,33,5,9,,,,,,,,
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,coconut,12365,Xi Lai Gaming,overall,"Sova, Brimstone",,223,39,31,19,8,,,,,,,,
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,YOU,4710,Xi Lai Gaming,overall,"Kayo, Skye, Breach",,200,38,33,19,5,,,,,,,,
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,Viva,36415,Xi Lai Gaming,overall,"Omen, Gekko, Cypher",,169,31,26,15,5,,,,,,,,
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,deLb,10821,All Gamers,overall,"Yoru, Vyse, Cypher",,195,38,38,4,0,,,,,,,,
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,monk,14431,All Gamers,overall,"Harbor, Gekko, Fade",,190,30,45,23,-15,,,,,,,,
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,Lsn,50080,All Gamers,overall,"Sova, Kayo, Breach",,176,33,39,18,-6,,,,,,,,
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,K1ra,46748,All Gamers,overall,"Omen, Brimstone",,166,31,38,15,-7,,,,,,,,
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,bunt,25949,All Gamers,overall,"Vyse, Raze, Neon",,122,20,41,15,-21,,,,,,,,
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,YOU,4710,Xi Lai Gaming,map,Kayo,,180,13,18,5,-5,,,,,,,Abyss,All Gamers
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,happywei,37927,Xi Lai Gaming,map,Cypher,,175,12,15,5,-3,,,,,,,Abyss,All Gamers
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,Viva,36415,Xi Lai Gaming,map,Omen,,156,11,15,7,-4,,,,,,,Abyss,All Gamers
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,Rarga,22047,Xi Lai Gaming,map,Jett,,155,11,16,3,-5,,,,,,,Abyss,All Gamers
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,coconut,12365,Xi Lai Gaming,map,Sova,,154,11,17,4,-6,,,,,,,Abyss,All Gamers
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,deLb,10821,All Gamers,map,Yoru,,269,23,9,0,14,,,,,,,Abyss,All Gamers
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,Lsn,50080,All Gamers,map,Sova,,255,20,11,6,9,,,,,,,Abyss,All Gamers
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,K1ra,46748,All Gamers,map,Omen,,222,17,13,6,4,,,,,,,Abyss,All Gamers
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,monk,14431,All Gamers,map,Harbor,,181,12,15,13,-3,,,,,,,Abyss,All Gamers
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,bunt,25949,All Gamers,map,Vyse,,144,9,12,10,-3,,,,,,,Abyss,All Gamers
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,happywei,37927,Xi Lai Gaming,map,Viper,,321,16,7,5,9,,,,,,,Bind,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,coconut,12365,Xi Lai Gaming,map,Brimstone,,291,15,6,8,9,,,,,,,Bind,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,Viva,36415,Xi Lai Gaming,map,Gekko,,245,13,3,3,10,,,,,,,Bind,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,Rarga,22047,Xi Lai Gaming,map,Raze,,221,12,6,0,6,,,,,,,Bind,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,YOU,4710,Xi Lai Gaming,map,Skye,,150,9,7,1,2,,,,,,,Bind,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,monk,14431,All Gamers,map,Gekko,,241,11,13,2,-2,,,,,,,Bind,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,deLb,10821,All Gamers,map,Vyse,,154,7,13,1,-6,,,,,,,Bind,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,Lsn,50080,All Gamers,map,Kayo,,146,6,13,7,-7,,,,,,,Bind,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,bunt,25949,All Gamers,map,Raze,,86,3,13,1,-10,,,,,,,Bind,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,K1ra,46748,All Gamers,map,Brimstone,,63,2,13,6,-11,,,,,,,Bind,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,Rarga,22047,Xi Lai Gaming,map,Neon,,313,19,11,2,8,,,,,,,Lotus,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,happywei,37927,Xi Lai Gaming,map,Omen,,299,21,7,7,14,,,,,,,Lotus,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,YOU,4710,Xi Lai Gaming,map,Breach,,270,16,8,13,8,,,,,,,Lotus,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,coconut,12365,Xi Lai Gaming,map,Sova,,223,13,8,7,5,,,,,,,Lotus,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,Viva,36415,Xi Lai Gaming,map,Cypher,,107,7,8,5,-1,,,,,,,Lotus,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,K1ra,46748,All Gamers,map,Omen,,212,12,12,3,0,,,,,,,Lotus,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,deLb,10821,All Gamers,map,Cypher,,162,8,16,3,-8,,,,,,,Lotus,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,monk,14431,All Gamers,map,Fade,,149,7,17,8,-10,,,,,,,Lotus,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,bunt,25949,All Gamers,map,Neon,,135,8,16,4,-8,,,,,,,Lotus,Xi Lai Gaming
+430853,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-18 06:20:00,XLG,AG,2 - 1,Lsn,50080,All Gamers,map,Breach,,128,7,15,5,-8,,,,,,,Lotus,Xi Lai Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,vo0kashu,3741,Dragon Ranger Gaming,overall,Cypher,,238,37,24,9,13,,,,,,,,
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,Flex1n,4705,Dragon Ranger Gaming,overall,"Astra, Omen",,225,35,26,17,9,,,,,,,,
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,Nicc,11524,Dragon Ranger Gaming,overall,"Kayo, Breach",,212,31,30,28,1,,,,,,,,
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,TvirusLuke,7841,Dragon Ranger Gaming,overall,Jett,,178,29,28,9,1,,,,,,,,
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,SpiritZ1,31753,Dragon Ranger Gaming,overall,"Fade, Sova",,177,25,31,10,-6,,,,,,,,
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,zjc,7135,TYLOO,overall,Sova,,231,29,32,13,-3,,,,,,,,
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,slowly,41739,TYLOO,overall,"Killjoy, Breach",,193,31,32,11,-1,,,,,,,,
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,Ninebody,3547,TYLOO,overall,"Jett, Cypher",,192,27,29,8,-2,,,,,,,,
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,5CM,47101,TYLOO,overall,"Astra, Omen",,183,26,33,14,-7,,,,,,,,
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,Eren,14444,TYLOO,overall,"Yoru, Neon",,167,26,31,12,-5,,,,,,,,
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,Nicc,11524,Dragon Ranger Gaming,map,Kayo,,264,19,15,13,4,,,,,,,Pearl,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,Flex1n,4705,Dragon Ranger Gaming,map,Astra,,255,17,11,12,6,,,,,,,Pearl,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,SpiritZ1,31753,Dragon Ranger Gaming,map,Fade,,214,15,14,4,1,,,,,,,Pearl,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,vo0kashu,3741,Dragon Ranger Gaming,map,Cypher,,189,14,11,5,3,,,,,,,Pearl,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,TvirusLuke,7841,Dragon Ranger Gaming,map,Jett,,151,11,11,4,0,,,,,,,Pearl,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,zjc,7135,TYLOO,map,Sova,,254,15,14,3,1,,,,,,,Pearl,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,Ninebody,3547,TYLOO,map,Jett,,208,14,14,3,0,,,,,,,Pearl,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,slowly,41739,TYLOO,map,Killjoy,,176,12,16,1,-4,,,,,,,Pearl,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,5CM,47101,TYLOO,map,Astra,,174,11,16,4,-5,,,,,,,Pearl,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,Eren,14444,TYLOO,map,Yoru,,147,10,16,4,-6,,,,,,,Pearl,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,vo0kashu,3741,Dragon Ranger Gaming,map,Cypher,,287,23,13,4,10,,,,,,,Haven,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,TvirusLuke,7841,Dragon Ranger Gaming,map,Jett,,205,18,17,5,1,,,,,,,Haven,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,Flex1n,4705,Dragon Ranger Gaming,map,Omen,,194,18,15,5,3,,,,,,,Haven,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,Nicc,11524,Dragon Ranger Gaming,map,Breach,,160,12,15,15,-3,,,,,,,Haven,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,SpiritZ1,31753,Dragon Ranger Gaming,map,Sova,,140,10,17,6,-7,,,,,,,Haven,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,slowly,41739,TYLOO,map,Breach,,209,19,16,10,3,,,,,,,Haven,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,zjc,7135,TYLOO,map,Sova,,207,14,18,10,-4,,,,,,,Haven,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,5CM,47101,TYLOO,map,Omen,,192,15,17,10,-2,,,,,,,Haven,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,Eren,14444,TYLOO,map,Neon,,187,16,15,8,1,,,,,,,Haven,Dragon Ranger Gaming
+430850,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 04:00:00,DRG,TYL,2 - 0,Ninebody,3547,TYLOO,map,Cypher,,175,13,15,5,-2,,,,,,,Haven,Dragon Ranger Gaming
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,GuanG,41054,Nova Esports,overall,"Cypher, Vyse",,258,62,40,7,22,,,,,,,,
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,SWERL,1209,Nova Esports,overall,"Raze, Jett",,227,54,39,11,15,,,,,,,,
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,CB,39697,Nova Esports,overall,"Neon, Sova, Deadlock",,195,42,47,18,-5,,,,,,,,
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Ezeir,46460,Nova Esports,overall,"Brimstone, Astra",,187,40,43,28,-3,,,,,,,,
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,o0o0o,4402,Nova Esports,overall,"Breach, Kayo, Skye",,161,36,45,33,-9,,,,,,,,
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Yuicaw,11218,Wolves Esports,overall,"Breach, Kayo, Cypher",,209,44,49,26,-5,,,,,,,,
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Lysoar,37489,Wolves Esports,overall,"Killjoy, Cypher, Vyse",,204,44,50,9,-6,,,,,,,,
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Spring,14125,Wolves Esports,overall,"Neon, Jett, Raze",,201,44,47,10,-3,,,,,,,,
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Juicy,7426,Wolves Esports,overall,"Brimstone, Astra, Omen",,175,40,48,30,-8,,,,,,,,
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,SiuFatBB,7849,Wolves Esports,overall,"Tejo, Sova, Skye",,158,37,40,8,-3,,,,,,,,
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,SWERL,1209,Nova Esports,map,Raze,,333,28,14,5,14,,,,,,,Fracture,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,CB,39697,Nova Esports,map,Neon,,229,18,17,7,1,,,,,,,Fracture,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,GuanG,41054,Nova Esports,map,Cypher,,211,20,16,1,4,,,,,,,Fracture,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,o0o0o,4402,Nova Esports,map,Breach,,139,13,15,13,-2,,,,,,,Fracture,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Ezeir,46460,Nova Esports,map,Brimstone,,135,10,18,15,-8,,,,,,,Fracture,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Lysoar,37489,Wolves Esports,map,Killjoy,,220,19,19,1,0,,,,,,,Fracture,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Juicy,7426,Wolves Esports,map,Brimstone,,218,17,18,16,-1,,,,,,,Fracture,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Spring,14125,Wolves Esports,map,Neon,,217,18,17,3,1,,,,,,,Fracture,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,SiuFatBB,7849,Wolves Esports,map,Tejo,,210,19,16,2,3,,,,,,,Fracture,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Yuicaw,11218,Wolves Esports,map,Breach,,95,7,19,11,-12,,,,,,,Fracture,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,GuanG,41054,Nova Esports,map,Cypher,,220,17,14,4,3,,,,,,,Abyss,Wolves Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,o0o0o,4402,Nova Esports,map,Kayo,,216,15,16,9,-1,,,,,,,Abyss,Wolves Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Ezeir,46460,Nova Esports,map,Astra,,171,12,16,10,-4,,,,,,,Abyss,Wolves Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,CB,39697,Nova Esports,map,Sova,,157,11,19,4,-8,,,,,,,Abyss,Wolves Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,SWERL,1209,Nova Esports,map,Jett,,150,12,15,3,-3,,,,,,,Abyss,Wolves Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Yuicaw,11218,Wolves Esports,map,Kayo,,290,22,12,12,10,,,,,,,Abyss,Wolves Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Spring,14125,Wolves Esports,map,Jett,,251,18,15,5,3,,,,,,,Abyss,Wolves Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Lysoar,37489,Wolves Esports,map,Cypher,,188,13,15,4,-2,,,,,,,Abyss,Wolves Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Juicy,7426,Wolves Esports,map,Astra,,158,13,14,7,-1,,,,,,,Abyss,Wolves Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,SiuFatBB,7849,Wolves Esports,map,Sova,,121,9,11,5,-2,,,,,,,Abyss,Wolves Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,GuanG,41054,Nova Esports,map,Vyse,,344,25,10,2,15,,,,,,,Split,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Ezeir,46460,Nova Esports,map,Astra,,254,18,9,3,9,,,,,,,Split,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,SWERL,1209,Nova Esports,map,Raze,,198,14,10,3,4,,,,,,,Split,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,CB,39697,Nova Esports,map,Deadlock,,198,13,11,7,2,,,,,,,Split,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,o0o0o,4402,Nova Esports,map,Skye,,127,8,14,11,-6,,,,,,,Split,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Yuicaw,11218,Wolves Esports,map,Cypher,,242,15,18,3,-3,,,,,,,Split,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Lysoar,37489,Wolves Esports,map,Vyse,,203,12,16,4,-4,,,,,,,Split,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Juicy,7426,Wolves Esports,map,Omen,,149,10,16,7,-6,,,,,,,Split,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,SiuFatBB,7849,Wolves Esports,map,Skye,,143,9,13,1,-4,,,,,,,Split,Nova Esports
+430849,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 1",2025-01-19 06:15:00,Nova Esports,WOL,2 - 1,Spring,14125,Wolves Esports,map,Raze,,134,8,15,2,-7,,,,,,,Split,Nova Esports
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,nephh,10698,Bilibili Gaming,overall,"Skye, Viper",,263,43,29,24,14,,,,,,,,
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,whzy,4885,Bilibili Gaming,overall,Raze,,250,39,32,10,7,,,,,,,,
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,Knight,4774,Bilibili Gaming,overall,"Cypher, Fade",,193,32,28,16,4,,,,,,,,
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,rushia,48878,Bilibili Gaming,overall,"Brimstone, Omen",,163,28,27,17,1,,,,,,,,
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,Levius,40845,Bilibili Gaming,overall,"Viper, Killjoy",,144,24,31,4,-7,,,,,,,,
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,yosemite,6022,FunPlus Phoenix,overall,"Clove, Viper",,262,45,31,5,14,,,,,,,,
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,Autumn,872,FunPlus Phoenix,overall,Yoru,,234,35,33,8,2,,,,,,,,
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,Life,3028,FunPlus Phoenix,overall,Raze,,171,24,36,7,-12,,,,,,,,
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,AAAAY,19530,FunPlus Phoenix,overall,"Sova, Fade",,159,27,35,4,-8,,,,,,,,
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,BerLIN,7857,FunPlus Phoenix,overall,Astra,,112,16,31,20,-15,,,,,,,,
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,whzy,4885,Bilibili Gaming,map,Raze,,325,26,14,7,12,,,,,,,Bind,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,nephh,10698,Bilibili Gaming,map,Skye,,210,19,14,11,5,,,,,,,Bind,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,Knight,4774,Bilibili Gaming,map,Cypher,,150,12,16,5,-4,,,,,,,Bind,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,rushia,48878,Bilibili Gaming,map,Brimstone,,143,11,14,9,-3,,,,,,,Bind,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,Levius,40845,Bilibili Gaming,map,Viper,,130,11,18,1,-7,,,,,,,Bind,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,yosemite,6022,FunPlus Phoenix,map,Clove,,268,24,16,2,8,,,,,,,Bind,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,AAAAY,19530,FunPlus Phoenix,map,Sova,,185,18,15,1,3,,,,,,,Bind,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,Autumn,872,FunPlus Phoenix,map,Yoru,,183,15,16,2,-1,,,,,,,Bind,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,Life,3028,FunPlus Phoenix,map,Raze,,182,13,17,3,-4,,,,,,,Bind,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,BerLIN,7857,FunPlus Phoenix,map,Astra,,93,6,15,11,-9,,,,,,,Bind,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,nephh,10698,Bilibili Gaming,map,Viper,,316,24,15,13,9,,,,,,,Lotus,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,Knight,4774,Bilibili Gaming,map,Fade,,235,20,12,11,8,,,,,,,Lotus,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,rushia,48878,Bilibili Gaming,map,Omen,,183,17,13,8,4,,,,,,,Lotus,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,whzy,4885,Bilibili Gaming,map,Raze,,175,13,18,3,-5,,,,,,,Lotus,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,Levius,40845,Bilibili Gaming,map,Killjoy,,158,13,13,3,0,,,,,,,Lotus,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,Autumn,872,FunPlus Phoenix,map,Yoru,,284,20,17,6,3,,,,,,,Lotus,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,yosemite,6022,FunPlus Phoenix,map,Viper,,255,21,15,3,6,,,,,,,Lotus,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,Life,3028,FunPlus Phoenix,map,Raze,,159,11,19,4,-8,,,,,,,Lotus,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,AAAAY,19530,FunPlus Phoenix,map,Fade,,133,9,20,3,-11,,,,,,,Lotus,Bilibili Gaming
+430845,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 04:00:00,BLG,FPX,2 - 0,BerLIN,7857,FunPlus Phoenix,map,Astra,,130,10,16,9,-6,,,,,,,Lotus,Bilibili Gaming
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,heybay,4712,Trace Esports,overall,"Viper, Deadlock",,286,35,15,10,20,,,,,,,,
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,Biank,3021,Trace Esports,overall,Fade,,232,27,20,15,7,,,,,,,,
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,FengF,4770,Trace Esports,overall,Raze,,205,25,20,7,5,,,,,,,,
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,LuoK1ng,3045,Trace Esports,overall,"Omen, Brimstone",,199,26,15,14,11,,,,,,,,
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,Kai,37494,Trace Esports,overall,Vyse,,189,25,19,11,6,,,,,,,,
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,CHICHOO,15559,EDward Gaming,overall,"Omen, Viper",,202,24,27,3,-3,,,,,,,,
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,Smoggy,4742,EDward Gaming,overall,"Clove, Brimstone",,186,21,26,12,-5,,,,,,,,
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,ZmjjKK,3520,EDward Gaming,overall,"Neon, Raze",,165,18,31,3,-13,,,,,,,,
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,S1Mon,13768,EDward Gaming,overall,"Breach, Tejo",,125,14,26,13,-12,,,,,,,,
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,nobody,3017,EDward Gaming,overall,"Fade, Skye",,99,12,28,4,-16,,,,,,,,
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,heybay,4712,Trace Esports,map,Viper,,364,22,7,6,15,,,,,,,Lotus,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,Biank,3021,Trace Esports,map,Fade,,213,12,6,8,6,,,,,,,Lotus,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,Kai,37494,Trace Esports,map,Vyse,,208,14,11,7,3,,,,,,,Lotus,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,LuoK1ng,3045,Trace Esports,map,Omen,,165,11,10,4,1,,,,,,,Lotus,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,FengF,4770,Trace Esports,map,Raze,,164,10,10,3,0,,,,,,,Lotus,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,CHICHOO,15559,EDward Gaming,map,Omen,,223,13,15,2,-2,,,,,,,Lotus,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,Smoggy,4742,EDward Gaming,map,Clove,,207,12,12,5,0,,,,,,,Lotus,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,ZmjjKK,3520,EDward Gaming,map,Neon,,133,7,16,2,-9,,,,,,,Lotus,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,S1Mon,13768,EDward Gaming,map,Breach,,124,6,12,9,-6,,,,,,,Lotus,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,nobody,3017,EDward Gaming,map,Fade,,98,6,14,1,-8,,,,,,,Lotus,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,Biank,3021,Trace Esports,map,Fade,,251,15,14,7,1,,,,,,,Bind,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,FengF,4770,Trace Esports,map,Raze,,246,15,10,4,5,,,,,,,Bind,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,LuoK1ng,3045,Trace Esports,map,Brimstone,,233,15,5,10,10,,,,,,,Bind,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,heybay,4712,Trace Esports,map,Deadlock,,208,13,8,4,5,,,,,,,Bind,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,Kai,37494,Trace Esports,map,Vyse,,170,11,8,4,3,,,,,,,Bind,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,ZmjjKK,3520,EDward Gaming,map,Raze,,196,11,15,1,-4,,,,,,,Bind,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,CHICHOO,15559,EDward Gaming,map,Viper,,181,11,12,1,-1,,,,,,,Bind,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,Smoggy,4742,EDward Gaming,map,Brimstone,,164,9,14,7,-5,,,,,,,Bind,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,S1Mon,13768,EDward Gaming,map,Tejo,,125,8,14,4,-6,,,,,,,Bind,Trace Esports
+430846,VCT 2025: China Kickoff,"Main Event: 
+						Upper Semifinals",2025-01-20 06:25:00,TE,EDG,2 - 0,nobody,3017,EDward Gaming,map,Skye,,99,6,14,3,-8,,,,,,,Bind,Trace Esports
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,Ezeir,46460,Nova Esports,overall,"Astra, Brimstone",,229,32,30,17,2,,,,,,,,
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,CB,39697,Nova Esports,overall,"Killjoy, Deadlock",,190,26,30,10,-4,,,,,,,,
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,SWERL,1209,Nova Esports,overall,"Jett, Raze",,178,24,34,6,-10,,,,,,,,
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,GuanG,41054,Nova Esports,overall,Vyse,,168,24,31,7,-7,,,,,,,,
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,o0o0o,4402,Nova Esports,overall,Skye,,138,20,33,6,-13,,,,,,,,
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,Flex1n,4705,Dragon Ranger Gaming,overall,"Astra, Brimstone",,232,35,21,21,14,,,,,,,,
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,vo0kashu,3741,Dragon Ranger Gaming,overall,"Cypher, Vyse",,220,31,22,11,9,,,,,,,,
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,SpiritZ1,31753,Dragon Ranger Gaming,overall,"Fade, Deadlock",,218,35,24,8,11,,,,,,,,
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,TvirusLuke,7841,Dragon Ranger Gaming,overall,"Jett, Raze",,205,28,33,8,-5,,,,,,,,
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,Nicc,11524,Dragon Ranger Gaming,overall,Kayo,,196,29,26,32,3,,,,,,,,
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,Ezeir,46460,Nova Esports,map,Astra,,227,16,16,7,0,,,,,,,Pearl,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,CB,39697,Nova Esports,map,Killjoy,,173,12,14,3,-2,,,,,,,Pearl,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,GuanG,41054,Nova Esports,map,Vyse,,170,13,15,4,-2,,,,,,,Pearl,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,SWERL,1209,Nova Esports,map,Jett,,161,11,18,3,-7,,,,,,,Pearl,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,o0o0o,4402,Nova Esports,map,Skye,,153,12,17,2,-5,,,,,,,Pearl,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,Nicc,11524,Dragon Ranger Gaming,map,Kayo,,244,19,13,15,6,,,,,,,Pearl,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,SpiritZ1,31753,Dragon Ranger Gaming,map,Fade,,232,19,12,3,7,,,,,,,Pearl,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,Flex1n,4705,Dragon Ranger Gaming,map,Astra,,229,19,11,12,8,,,,,,,Pearl,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,vo0kashu,3741,Dragon Ranger Gaming,map,Cypher,,186,13,11,6,2,,,,,,,Pearl,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,TvirusLuke,7841,Dragon Ranger Gaming,map,Jett,,157,10,17,4,-7,,,,,,,Pearl,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,Ezeir,46460,Nova Esports,map,Brimstone,,230,16,14,10,2,,,,,,,Bind,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,CB,39697,Nova Esports,map,Deadlock,,207,14,16,7,-2,,,,,,,Bind,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,SWERL,1209,Nova Esports,map,Raze,,194,13,16,3,-3,,,,,,,Bind,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,GuanG,41054,Nova Esports,map,Vyse,,166,11,16,3,-5,,,,,,,Bind,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,o0o0o,4402,Nova Esports,map,Skye,,123,8,16,4,-8,,,,,,,Bind,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,vo0kashu,3741,Dragon Ranger Gaming,map,Vyse,,253,18,11,5,7,,,,,,,Bind,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,TvirusLuke,7841,Dragon Ranger Gaming,map,Raze,,252,18,16,4,2,,,,,,,Bind,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,Flex1n,4705,Dragon Ranger Gaming,map,Brimstone,,235,16,10,9,6,,,,,,,Bind,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,SpiritZ1,31753,Dragon Ranger Gaming,map,Deadlock,,203,16,12,5,4,,,,,,,Bind,Dragon Ranger Gaming
+430854,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 04:00:00,Nova Esports,DRG,0 - 2,Nicc,11524,Dragon Ranger Gaming,map,Kayo,,148,10,13,17,-3,,,,,,,Bind,Dragon Ranger Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Z1yan,41029,JD Mall JDG Esports(JDG Esports),overall,"Killjoy, Vyse, Cypher",,244,52,38,13,14,,,,,,,,
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,stew,16924,JD Mall JDG Esports(JDG Esports),overall,"Jett, Raze, Neon",,232,49,42,8,7,,,,,,,,
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Babyblue,15302,JD Mall JDG Esports(JDG Esports),overall,"Fade, Tejo, Sova",,194,38,45,11,-7,,,,,,,,
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,jkuro,3519,JD Mall JDG Esports(JDG Esports),overall,"Astra, Brimstone, Omen",,159,31,44,24,-13,,,,,,,,
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,MrCANI,37674,JD Mall JDG Esports(JDG Esports),overall,"Kayo, Breach",,127,27,46,14,-19,,,,,,,,
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,happywei,37927,Xi Lai Gaming,overall,"Astra, Viper, Omen",,241,47,35,27,12,,,,,,,,
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Rarga,22047,Xi Lai Gaming,overall,"Neon, Raze",,227,45,47,9,-2,,,,,,,,
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Viva,36415,Xi Lai Gaming,overall,"Killjoy, Gekko, Cypher",,211,46,34,15,12,,,,,,,,
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,YOU,4710,Xi Lai Gaming,overall,"Kayo, Skye, Breach",,185,38,37,37,1,,,,,,,,
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,coconut,12365,Xi Lai Gaming,overall,"Sova, Brimstone",,177,37,42,19,-5,,,,,,,,
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,stew,16924,JD Mall JDG Esports(JDG Esports),map,Jett,,349,28,13,1,15,,,,,,,Pearl,JD Mall JDG Esports(JDG Esports)
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Z1yan,41029,JD Mall JDG Esports(JDG Esports),map,Killjoy,,215,19,12,5,7,,,,,,,Pearl,JD Mall JDG Esports(JDG Esports)
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,jkuro,3519,JD Mall JDG Esports(JDG Esports),map,Astra,,190,14,14,10,0,,,,,,,Pearl,JD Mall JDG Esports(JDG Esports)
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Babyblue,15302,JD Mall JDG Esports(JDG Esports),map,Fade,,167,12,16,8,-4,,,,,,,Pearl,JD Mall JDG Esports(JDG Esports)
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,MrCANI,37674,JD Mall JDG Esports(JDG Esports),map,Kayo,,146,12,16,8,-4,,,,,,,Pearl,JD Mall JDG Esports(JDG Esports)
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,happywei,37927,Xi Lai Gaming,map,Astra,,275,19,16,9,3,,,,,,,Pearl,JD Mall JDG Esports(JDG Esports)
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Viva,36415,Xi Lai Gaming,map,Killjoy,,255,20,14,4,6,,,,,,,Pearl,JD Mall JDG Esports(JDG Esports)
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Rarga,22047,Xi Lai Gaming,map,Neon,,131,10,19,3,-9,,,,,,,Pearl,JD Mall JDG Esports(JDG Esports)
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,coconut,12365,Xi Lai Gaming,map,Sova,,129,11,17,3,-6,,,,,,,Pearl,JD Mall JDG Esports(JDG Esports)
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,YOU,4710,Xi Lai Gaming,map,Kayo,,122,9,17,13,-8,,,,,,,Pearl,JD Mall JDG Esports(JDG Esports)
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Z1yan,41029,JD Mall JDG Esports(JDG Esports),map,Vyse,,255,15,14,5,1,,,,,,,Bind,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Babyblue,15302,JD Mall JDG Esports(JDG Esports),map,Tejo,,234,14,14,0,0,,,,,,,Bind,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,stew,16924,JD Mall JDG Esports(JDG Esports),map,Raze,,141,8,13,1,-5,,,,,,,Bind,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,jkuro,3519,JD Mall JDG Esports(JDG Esports),map,Brimstone,,136,7,16,6,-9,,,,,,,Bind,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,MrCANI,37674,JD Mall JDG Esports(JDG Esports),map,Kayo,,112,6,15,3,-9,,,,,,,Bind,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,YOU,4710,Xi Lai Gaming,map,Skye,,323,23,8,8,15,,,,,,,Bind,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Rarga,22047,Xi Lai Gaming,map,Raze,,260,15,11,5,4,,,,,,,Bind,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,coconut,12365,Xi Lai Gaming,map,Brimstone,,232,13,11,13,2,,,,,,,Bind,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,happywei,37927,Xi Lai Gaming,map,Viper,,226,13,9,7,4,,,,,,,Bind,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Viva,36415,Xi Lai Gaming,map,Gekko,,119,8,11,4,-3,,,,,,,Bind,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Z1yan,41029,JD Mall JDG Esports(JDG Esports),map,Cypher,,262,18,12,3,6,,,,,,,Haven,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,stew,16924,JD Mall JDG Esports(JDG Esports),map,Neon,,207,13,16,6,-3,,,,,,,Haven,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Babyblue,15302,JD Mall JDG Esports(JDG Esports),map,Sova,,182,12,15,3,-3,,,,,,,Haven,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,jkuro,3519,JD Mall JDG Esports(JDG Esports),map,Omen,,152,10,14,8,-4,,,,,,,Haven,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,MrCANI,37674,JD Mall JDG Esports(JDG Esports),map,Breach,,122,9,15,3,-6,,,,,,,Haven,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Rarga,22047,Xi Lai Gaming,map,Neon,,290,20,17,1,3,,,,,,,Haven,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,Viva,36415,Xi Lai Gaming,map,Cypher,,259,18,9,7,9,,,,,,,Haven,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,happywei,37927,Xi Lai Gaming,map,Omen,,223,15,10,11,5,,,,,,,Haven,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,coconut,12365,Xi Lai Gaming,map,Sova,,170,13,14,3,-1,,,,,,,Haven,Xi Lai Gaming
+430855,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 2",2025-01-21 06:15:00,JD Mall JDG Esports(JDG Esports),XLG,1 - 2,YOU,4710,Xi Lai Gaming,map,Breach,,111,6,12,16,-6,,,,,,,Haven,Xi Lai Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Life,3028,FunPlus Phoenix,overall,"Yoru, Phoenix, Jett",,321,63,42,14,21,,,,,,,,
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Autumn,872,FunPlus Phoenix,overall,"Omen, Cypher",,210,41,40,19,1,,,,,,,,
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,yosemite,6022,FunPlus Phoenix,overall,"Viper, Clove",,184,38,42,12,-4,,,,,,,,
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,AAAAY,19530,FunPlus Phoenix,overall,"Gekko, Fade, Tejo",,176,37,38,12,-1,,,,,,,,
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,BerLIN,7857,FunPlus Phoenix,overall,"Astra, Kayo",,166,32,38,27,-6,,,,,,,,
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,vo0kashu,3741,Dragon Ranger Gaming,overall,"Omen, Cypher",,241,50,40,24,10,,,,,,,,
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Nicc,11524,Dragon Ranger Gaming,overall,"Kayo, Breach",,213,43,38,31,5,,,,,,,,
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,TvirusLuke,7841,Dragon Ranger Gaming,overall,Jett,,211,46,47,8,-1,,,,,,,,
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Flex1n,4705,Dragon Ranger Gaming,overall,"Astra, Omen",,161,32,40,20,-8,,,,,,,,
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,SpiritZ1,31753,Dragon Ranger Gaming,overall,"Sova, Fade",,135,29,46,10,-17,,,,,,,,
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Life,3028,FunPlus Phoenix,map,Yoru,,276,23,16,6,7,,,,,,,Abyss,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,AAAAY,19530,FunPlus Phoenix,map,Gekko,,207,18,16,3,2,,,,,,,Abyss,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Autumn,872,FunPlus Phoenix,map,Omen,,176,14,16,8,-2,,,,,,,Abyss,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,BerLIN,7857,FunPlus Phoenix,map,Astra,,155,12,17,7,-5,,,,,,,Abyss,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,yosemite,6022,FunPlus Phoenix,map,Viper,,138,11,18,2,-7,,,,,,,Abyss,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,TvirusLuke,7841,Dragon Ranger Gaming,map,Jett,,266,23,19,2,4,,,,,,,Abyss,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Nicc,11524,Dragon Ranger Gaming,map,Kayo,,236,19,13,10,6,,,,,,,Abyss,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,vo0kashu,3741,Dragon Ranger Gaming,map,Omen,,205,17,14,13,3,,,,,,,Abyss,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,SpiritZ1,31753,Dragon Ranger Gaming,map,Sova,,150,13,17,5,-4,,,,,,,Abyss,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Flex1n,4705,Dragon Ranger Gaming,map,Astra,,136,11,15,8,-4,,,,,,,Abyss,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Life,3028,FunPlus Phoenix,map,Phoenix,,362,19,8,5,11,,,,,,,Pearl,FunPlus Phoenix
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,BerLIN,7857,FunPlus Phoenix,map,Astra,,278,17,4,7,13,,,,,,,Pearl,FunPlus Phoenix
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Autumn,872,FunPlus Phoenix,map,Cypher,,267,14,6,5,8,,,,,,,Pearl,FunPlus Phoenix
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,AAAAY,19530,FunPlus Phoenix,map,Fade,,193,11,6,3,5,,,,,,,Pearl,FunPlus Phoenix
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,yosemite,6022,FunPlus Phoenix,map,Viper,,171,8,6,5,2,,,,,,,Pearl,FunPlus Phoenix
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Flex1n,4705,Dragon Ranger Gaming,map,Astra,,199,9,14,4,-5,,,,,,,Pearl,FunPlus Phoenix
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,vo0kashu,3741,Dragon Ranger Gaming,map,Cypher,,162,7,14,3,-7,,,,,,,Pearl,FunPlus Phoenix
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Nicc,11524,Dragon Ranger Gaming,map,Kayo,,145,5,14,6,-9,,,,,,,Pearl,FunPlus Phoenix
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,TvirusLuke,7841,Dragon Ranger Gaming,map,Jett,,107,5,14,2,-9,,,,,,,Pearl,FunPlus Phoenix
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,SpiritZ1,31753,Dragon Ranger Gaming,map,Fade,,100,4,13,1,-9,,,,,,,Pearl,FunPlus Phoenix
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Life,3028,FunPlus Phoenix,map,Jett,,324,21,18,3,3,,,,,,,Haven,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,yosemite,6022,FunPlus Phoenix,map,Clove,,244,19,18,5,1,,,,,,,Haven,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Autumn,872,FunPlus Phoenix,map,Omen,,186,13,18,6,-5,,,,,,,Haven,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,AAAAY,19530,FunPlus Phoenix,map,Tejo,,127,8,16,6,-8,,,,,,,Haven,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,BerLIN,7857,FunPlus Phoenix,map,Kayo,,65,3,17,13,-14,,,,,,,Haven,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,vo0kashu,3741,Dragon Ranger Gaming,map,Cypher,,357,26,12,8,14,,,,,,,Haven,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,TvirusLuke,7841,Dragon Ranger Gaming,map,Jett,,260,18,14,4,4,,,,,,,Haven,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Nicc,11524,Dragon Ranger Gaming,map,Breach,,258,19,11,15,8,,,,,,,Haven,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,SpiritZ1,31753,Dragon Ranger Gaming,map,Sova,,154,12,16,4,-4,,,,,,,Haven,Dragon Ranger Gaming
+430856,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 04:00:00,FPX,DRG,1 - 2,Flex1n,4705,Dragon Ranger Gaming,map,Omen,,148,12,11,8,1,,,,,,,Haven,Dragon Ranger Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,ZmjjKK,3520,EDward Gaming,overall,"Neon, Raze, Jett",,303,65,45,16,20,,,,,,,,
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,nobody,3017,EDward Gaming,overall,"Sova, Tejo",,219,44,38,19,6,,,,,,,,
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,CHICHOO,15559,EDward Gaming,overall,"Omen, Vyse, Cypher",,214,48,36,9,12,,,,,,,,
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,Smoggy,4742,EDward Gaming,overall,"Clove, Brimstone, Omen",,187,44,39,20,5,,,,,,,,
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,S1Mon,13768,EDward Gaming,overall,"Breach, Kayo",,132,27,37,35,-10,,,,,,,,
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,happywei,37927,Xi Lai Gaming,overall,"Omen, Viper",,237,55,43,21,12,,,,,,,,
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,Rarga,22047,Xi Lai Gaming,overall,"Neon, Raze",,234,54,50,9,4,,,,,,,,
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,coconut,12365,Xi Lai Gaming,overall,"Sova, Brimstone",,172,32,46,17,-14,,,,,,,,
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,YOU,4710,Xi Lai Gaming,overall,"Breach, Skye",,118,27,41,24,-14,,,,,,,,
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,Viva,36415,Xi Lai Gaming,overall,"Cypher, Gekko",,111,26,48,18,-22,,,,,,,,
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,ZmjjKK,3520,EDward Gaming,map,Neon,,249,22,21,6,1,,,,,,,Lotus,Xi Lai Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,Smoggy,4742,EDward Gaming,map,Clove,,221,22,22,6,0,,,,,,,Lotus,Xi Lai Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,S1Mon,13768,EDward Gaming,map,Breach,,174,15,16,18,-1,,,,,,,Lotus,Xi Lai Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,CHICHOO,15559,EDward Gaming,map,Omen,,169,17,18,4,-1,,,,,,,Lotus,Xi Lai Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,nobody,3017,EDward Gaming,map,Sova,,161,14,18,7,-4,,,,,,,Lotus,Xi Lai Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,Rarga,22047,Xi Lai Gaming,map,Neon,,305,27,22,4,5,,,,,,,Lotus,Xi Lai Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,happywei,37927,Xi Lai Gaming,map,Omen,,239,23,18,11,5,,,,,,,Lotus,Xi Lai Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,coconut,12365,Xi Lai Gaming,map,Sova,,177,14,17,9,-3,,,,,,,Lotus,Xi Lai Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,YOU,4710,Xi Lai Gaming,map,Breach,,175,16,14,17,2,,,,,,,Lotus,Xi Lai Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,Viva,36415,Xi Lai Gaming,map,Cypher,,145,14,19,9,-5,,,,,,,Lotus,Xi Lai Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,ZmjjKK,3520,EDward Gaming,map,Raze,,357,29,15,7,14,,,,,,,Bind,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,CHICHOO,15559,EDward Gaming,map,Vyse,,205,18,12,3,6,,,,,,,Bind,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,nobody,3017,EDward Gaming,map,Tejo,,166,13,17,7,-4,,,,,,,Bind,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,Smoggy,4742,EDward Gaming,map,Brimstone,,140,12,11,5,1,,,,,,,Bind,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,S1Mon,13768,EDward Gaming,map,Kayo,,104,6,17,11,-11,,,,,,,Bind,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,happywei,37927,Xi Lai Gaming,map,Viper,,300,25,14,4,11,,,,,,,Bind,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,Rarga,22047,Xi Lai Gaming,map,Raze,,274,22,15,5,7,,,,,,,Bind,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,Viva,36415,Xi Lai Gaming,map,Gekko,,114,9,17,6,-8,,,,,,,Bind,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,coconut,12365,Xi Lai Gaming,map,Brimstone,,113,8,17,7,-9,,,,,,,Bind,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,YOU,4710,Xi Lai Gaming,map,Skye,,104,8,15,5,-7,,,,,,,Bind,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,nobody,3017,EDward Gaming,map,Sova,,331,17,3,5,14,,,,,,,Haven,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,ZmjjKK,3520,EDward Gaming,map,Jett,,302,14,9,3,5,,,,,,,Haven,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,CHICHOO,15559,EDward Gaming,map,Cypher,,268,13,6,2,7,,,,,,,Haven,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,Smoggy,4742,EDward Gaming,map,Omen,,200,10,6,9,4,,,,,,,Haven,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,S1Mon,13768,EDward Gaming,map,Breach,,119,6,4,6,2,,,,,,,Haven,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,coconut,12365,Xi Lai Gaming,map,Sova,,225,10,12,1,-2,,,,,,,Haven,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,happywei,37927,Xi Lai Gaming,map,Omen,,173,7,11,6,-4,,,,,,,Haven,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,Rarga,22047,Xi Lai Gaming,map,Neon,,124,5,13,0,-8,,,,,,,Haven,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,Viva,36415,Xi Lai Gaming,map,Cypher,,75,3,12,3,-9,,,,,,,Haven,EDward Gaming
+430857,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 3",2025-01-22 07:05:00,EDG,XLG,2 - 1,YOU,4710,Xi Lai Gaming,map,Breach,,74,3,12,2,-9,,,,,,,Haven,EDward Gaming
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Knight,4774,Bilibili Gaming,overall,"Cypher, Sova, Fade",,221,53,43,17,10,,,,,,,,
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,nephh,10698,Bilibili Gaming,overall,"Skye, Viper",,217,47,50,22,-3,,,,,,,,
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,whzy,4885,Bilibili Gaming,overall,"Raze, Neon",,208,47,47,11,0,,,,,,,,
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Levius,40845,Bilibili Gaming,overall,"Viper, Killjoy",,186,43,49,12,-6,,,,,,,,
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,rushia,48878,Bilibili Gaming,overall,"Brimstone, Omen",,156,36,50,22,-14,,,,,,,,
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,FengF,4770,Trace Esports,overall,"Raze, Killjoy",,290,67,45,11,22,,,,,,,,
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Kai,37494,Trace Esports,overall,"Vyse, Neon",,230,49,44,17,5,,,,,,,,
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Biank,3021,Trace Esports,overall,"Fade, Sova",,204,43,48,24,-5,,,,,,,,
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,LuoK1ng,3045,Trace Esports,overall,"Brimstone, Omen",,190,40,46,43,-6,,,,,,,,
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,heybay,4712,Trace Esports,overall,"Deadlock, Breach, Viper",,170,40,43,23,-3,,,,,,,,
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,nephh,10698,Bilibili Gaming,map,Skye,,253,19,16,7,3,,,,,,,Bind,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,whzy,4885,Bilibili Gaming,map,Raze,,237,17,14,5,3,,,,,,,Bind,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Knight,4774,Bilibili Gaming,map,Cypher,,229,19,12,5,7,,,,,,,Bind,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Levius,40845,Bilibili Gaming,map,Viper,,140,11,19,4,-8,,,,,,,Bind,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,rushia,48878,Bilibili Gaming,map,Brimstone,,112,8,17,6,-9,,,,,,,Bind,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Kai,37494,Trace Esports,map,Vyse,,360,27,13,5,14,,,,,,,Bind,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,FengF,4770,Trace Esports,map,Raze,,321,24,13,4,11,,,,,,,Bind,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,LuoK1ng,3045,Trace Esports,map,Brimstone,,171,10,16,18,-6,,,,,,,Bind,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Biank,3021,Trace Esports,map,Fade,,115,7,18,9,-11,,,,,,,Bind,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,heybay,4712,Trace Esports,map,Deadlock,,111,10,14,5,-4,,,,,,,Bind,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Knight,4774,Bilibili Gaming,map,Sova,,227,20,15,6,5,,,,,,,Haven,Bilibili Gaming
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,whzy,4885,Bilibili Gaming,map,Neon,,223,19,17,5,2,,,,,,,Haven,Bilibili Gaming
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,nephh,10698,Bilibili Gaming,map,Viper,,220,18,16,9,2,,,,,,,Haven,Bilibili Gaming
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Levius,40845,Bilibili Gaming,map,Killjoy,,205,19,16,2,3,,,,,,,Haven,Bilibili Gaming
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,rushia,48878,Bilibili Gaming,map,Omen,,193,16,17,10,-1,,,,,,,Haven,Bilibili Gaming
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Biank,3021,Trace Esports,map,Sova,,271,21,17,7,4,,,,,,,Haven,Bilibili Gaming
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,FengF,4770,Trace Esports,map,Killjoy,,248,22,17,4,5,,,,,,,Haven,Bilibili Gaming
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,heybay,4712,Trace Esports,map,Breach,,199,15,19,12,-4,,,,,,,Haven,Bilibili Gaming
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,LuoK1ng,3045,Trace Esports,map,Omen,,194,14,20,13,-6,,,,,,,Haven,Bilibili Gaming
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Kai,37494,Trace Esports,map,Neon,,122,9,19,5,-10,,,,,,,Haven,Bilibili Gaming
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Levius,40845,Bilibili Gaming,map,Killjoy,,212,13,14,6,-1,,,,,,,Lotus,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Knight,4774,Bilibili Gaming,map,Fade,,208,14,16,6,-2,,,,,,,Lotus,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,nephh,10698,Bilibili Gaming,map,Viper,,179,10,18,6,-8,,,,,,,Lotus,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,whzy,4885,Bilibili Gaming,map,Raze,,164,11,16,1,-5,,,,,,,Lotus,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,rushia,48878,Bilibili Gaming,map,Omen,,164,12,16,6,-4,,,,,,,Lotus,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,FengF,4770,Trace Esports,map,Raze,,300,21,15,3,6,,,,,,,Lotus,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Biank,3021,Trace Esports,map,Fade,,226,15,13,8,2,,,,,,,Lotus,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,Kai,37494,Trace Esports,map,Vyse,,207,13,12,7,1,,,,,,,Lotus,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,LuoK1ng,3045,Trace Esports,map,Omen,,204,16,10,12,6,,,,,,,Lotus,Trace Esports
+430847,VCT 2025: China Kickoff,"Main Event: 
+						Upper Final",2025-01-23 04:00:00,BLG,TE,1 - 2,heybay,4712,Trace Esports,map,Viper,,201,15,10,6,5,,,,,,,Lotus,Trace Esports
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,Flex1n,4705,Dragon Ranger Gaming,overall,"Omen, Astra",,190,23,29,18,-6,,,,,,,,
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,vo0kashu,3741,Dragon Ranger Gaming,overall,Cypher,,181,22,29,7,-7,,,,,,,,
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,SpiritZ1,31753,Dragon Ranger Gaming,overall,"Sova, Fade",,153,18,33,7,-15,,,,,,,,
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,TvirusLuke,7841,Dragon Ranger Gaming,overall,Jett,,147,21,33,2,-12,,,,,,,,
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,Nicc,11524,Dragon Ranger Gaming,overall,"Breach, Kayo",,108,10,31,18,-21,,,,,,,,
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,ZmjjKK,3520,EDward Gaming,overall,"Jett, Neon",,291,34,27,14,7,,,,,,,,
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,Smoggy,4742,EDward Gaming,overall,"Omen, Astra",,284,38,14,19,24,,,,,,,,
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,nobody,3017,EDward Gaming,overall,Sova,,251,36,16,8,20,,,,,,,,
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,CHICHOO,15559,EDward Gaming,overall,Cypher,,220,27,17,8,10,,,,,,,,
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,S1Mon,13768,EDward Gaming,overall,"Breach, Kayo",,157,20,20,28,0,,,,,,,,
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,vo0kashu,3741,Dragon Ranger Gaming,map,Cypher,,173,7,12,1,-5,,,,,,,Haven,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,Flex1n,4705,Dragon Ranger Gaming,map,Omen,,164,7,13,4,-6,,,,,,,Haven,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,SpiritZ1,31753,Dragon Ranger Gaming,map,Sova,,131,5,13,4,-8,,,,,,,Haven,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,Nicc,11524,Dragon Ranger Gaming,map,Breach,,94,3,13,3,-10,,,,,,,Haven,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,TvirusLuke,7841,Dragon Ranger Gaming,map,Jett,,48,2,13,0,-11,,,,,,,Haven,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,ZmjjKK,3520,EDward Gaming,map,Jett,,344,17,11,1,6,,,,,,,Haven,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,Smoggy,4742,EDward Gaming,map,Omen,,322,17,4,7,13,,,,,,,Haven,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,CHICHOO,15559,EDward Gaming,map,Cypher,,272,14,1,3,13,,,,,,,Haven,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,nobody,3017,EDward Gaming,map,Sova,,180,10,3,4,7,,,,,,,Haven,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,S1Mon,13768,EDward Gaming,map,Breach,,138,6,5,12,1,,,,,,,Haven,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,TvirusLuke,7841,Dragon Ranger Gaming,map,Jett,,245,19,20,2,-1,,,,,,,Pearl,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,Flex1n,4705,Dragon Ranger Gaming,map,Astra,,215,16,16,14,0,,,,,,,Pearl,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,vo0kashu,3741,Dragon Ranger Gaming,map,Cypher,,189,15,17,6,-2,,,,,,,Pearl,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,SpiritZ1,31753,Dragon Ranger Gaming,map,Fade,,175,13,20,3,-7,,,,,,,Pearl,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,Nicc,11524,Dragon Ranger Gaming,map,Kayo,,121,7,18,15,-11,,,,,,,Pearl,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,nobody,3017,EDward Gaming,map,Sova,,322,26,13,4,13,,,,,,,Pearl,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,Smoggy,4742,EDward Gaming,map,Astra,,246,21,10,12,11,,,,,,,Pearl,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,ZmjjKK,3520,EDward Gaming,map,Neon,,237,17,16,13,1,,,,,,,Pearl,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,S1Mon,13768,EDward Gaming,map,Kayo,,175,14,15,16,-1,,,,,,,Pearl,EDward Gaming
+430858,VCT 2025: China Kickoff,"Main Event: 
+						Lower Round 4",2025-01-23 07:15:00,DRG,EDG,0 - 2,CHICHOO,15559,EDward Gaming,map,Cypher,,167,13,16,5,-3,,,,,,,Pearl,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,nephh,10698,Bilibili Gaming,overall,"Kayo, Viper",,229,46,49,21,-3,,,,,,,,
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,Knight,4774,Bilibili Gaming,overall,"Fade, Sova",,190,39,43,20,-4,,,,,,,,
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,Levius,40845,Bilibili Gaming,overall,Killjoy,,168,37,51,7,-14,,,,,,,,
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,rushia,48878,Bilibili Gaming,overall,"Astra, Omen",,160,38,49,22,-11,,,,,,,,
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,whzy,4885,Bilibili Gaming,overall,"Neon, Raze",,149,34,51,6,-17,,,,,,,,
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,ZmjjKK,3520,EDward Gaming,overall,"Neon, Jett",,272,61,44,11,17,,,,,,,,
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,Smoggy,4742,EDward Gaming,overall,"Astra, Omen, Clove",,230,54,39,22,15,,,,,,,,
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,nobody,3017,EDward Gaming,overall,Sova,,212,47,40,13,7,,,,,,,,
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,CHICHOO,15559,EDward Gaming,overall,"Cypher, Omen",,211,47,38,18,9,,,,,,,,
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,S1Mon,13768,EDward Gaming,overall,"Kayo, Breach",,149,34,34,32,0,,,,,,,,
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,nephh,10698,Bilibili Gaming,map,Kayo,,228,18,17,16,1,,,,,,,Pearl,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,rushia,48878,Bilibili Gaming,map,Astra,,211,21,19,11,2,,,,,,,Pearl,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,whzy,4885,Bilibili Gaming,map,Neon,,208,18,20,4,-2,,,,,,,Pearl,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,Levius,40845,Bilibili Gaming,map,Killjoy,,185,17,19,3,-2,,,,,,,Pearl,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,Knight,4774,Bilibili Gaming,map,Fade,,141,13,18,6,-5,,,,,,,Pearl,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,ZmjjKK,3520,EDward Gaming,map,Neon,,253,24,21,2,3,,,,,,,Pearl,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,Smoggy,4742,EDward Gaming,map,Astra,,212,19,17,11,2,,,,,,,Pearl,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,nobody,3017,EDward Gaming,map,Sova,,209,19,18,4,1,,,,,,,Pearl,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,CHICHOO,15559,EDward Gaming,map,Cypher,,182,18,15,7,3,,,,,,,Pearl,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,S1Mon,13768,EDward Gaming,map,Kayo,,165,13,16,17,-3,,,,,,,Pearl,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,nephh,10698,Bilibili Gaming,map,Viper,,201,14,16,1,-2,,,,,,,Haven,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,Knight,4774,Bilibili Gaming,map,Sova,,184,11,12,8,-1,,,,,,,Haven,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,Levius,40845,Bilibili Gaming,map,Killjoy,,163,12,17,2,-5,,,,,,,Haven,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,rushia,48878,Bilibili Gaming,map,Omen,,150,9,15,9,-6,,,,,,,Haven,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,whzy,4885,Bilibili Gaming,map,Neon,,127,8,16,1,-8,,,,,,,Haven,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,ZmjjKK,3520,EDward Gaming,map,Jett,,354,24,11,2,13,,,,,,,Haven,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,Smoggy,4742,EDward Gaming,map,Omen,,269,19,12,7,7,,,,,,,Haven,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,nobody,3017,EDward Gaming,map,Sova,,201,12,11,5,1,,,,,,,Haven,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,CHICHOO,15559,EDward Gaming,map,Cypher,,185,12,11,7,1,,,,,,,Haven,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,S1Mon,13768,EDward Gaming,map,Breach,,110,9,9,6,0,,,,,,,Haven,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,nephh,10698,Bilibili Gaming,map,Viper,,258,14,16,4,-2,,,,,,,Lotus,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,Knight,4774,Bilibili Gaming,map,Fade,,244,15,13,6,2,,,,,,,Lotus,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,Levius,40845,Bilibili Gaming,map,Killjoy,,157,8,15,2,-7,,,,,,,Lotus,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,rushia,48878,Bilibili Gaming,map,Omen,,118,8,15,2,-7,,,,,,,Lotus,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,whzy,4885,Bilibili Gaming,map,Raze,,111,8,15,1,-7,,,,,,,Lotus,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,CHICHOO,15559,EDward Gaming,map,Omen,,266,17,12,4,5,,,,,,,Lotus,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,nobody,3017,EDward Gaming,map,Sova,,227,16,11,4,5,,,,,,,Lotus,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,ZmjjKK,3520,EDward Gaming,map,Neon,,210,13,12,7,1,,,,,,,Lotus,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,Smoggy,4742,EDward Gaming,map,Clove,,210,16,10,4,6,,,,,,,Lotus,EDward Gaming
+430860,VCT 2025: China Kickoff,"Main Event: 
+						Lower Final",2025-01-24 04:00:00,BLG,EDG,0 - 3,S1Mon,13768,EDward Gaming,map,Breach,,173,12,9,9,3,,,,,,,Lotus,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,LuoK1ng,3045,Trace Esports,overall,"Omen, Brimstone, Astra",,206,74,68,38,6,,,,,,,,
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Biank,3021,Trace Esports,overall,"Fade, Sova",,192,63,78,34,-15,,,,,,,,
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,heybay,4712,Trace Esports,overall,"Viper, Deadlock, Kayo, Breach",,191,61,76,31,-15,,,,,,,,
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Kai,37494,Trace Esports,overall,"Vyse, Jett, Neon",,183,65,73,17,-8,,,,,,,,
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,FengF,4770,Trace Esports,overall,"Raze, Cypher, Vyse",,181,58,78,11,-20,,,,,,,,
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,ZmjjKK,3520,EDward Gaming,overall,"Neon, Raze, Jett",,271,86,69,19,17,,,,,,,,
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,nobody,3017,EDward Gaming,overall,"Sova, Tejo, Fade",,240,87,58,19,29,,,,,,,,
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Smoggy,4742,EDward Gaming,overall,"Clove, Brimstone, Omen",,210,73,66,39,7,,,,,,,,
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,CHICHOO,15559,EDward Gaming,overall,"Omen, Vyse, Astra, Killjoy",,202,73,68,43,5,,,,,,,,
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,S1Mon,13768,EDward Gaming,overall,"Breach, Kayo",,150,54,60,47,-6,,,,,,,,
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Biank,3021,Trace Esports,map,Fade,,300,28,21,14,7,,,,,,,Lotus,Trace Esports
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,FengF,4770,Trace Esports,map,Raze,,225,20,20,3,0,,,,,,,Lotus,Trace Esports
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Kai,37494,Trace Esports,map,Vyse,,213,19,19,5,0,,,,,,,Lotus,Trace Esports
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,LuoK1ng,3045,Trace Esports,map,Omen,,206,18,15,13,3,,,,,,,Lotus,Trace Esports
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,heybay,4712,Trace Esports,map,Viper,,143,11,22,8,-11,,,,,,,Lotus,Trace Esports
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Smoggy,4742,EDward Gaming,map,Clove,,285,28,22,6,6,,,,,,,Lotus,Trace Esports
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,ZmjjKK,3520,EDward Gaming,map,Neon,,275,25,19,8,6,,,,,,,Lotus,Trace Esports
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,CHICHOO,15559,EDward Gaming,map,Omen,,218,19,20,14,-1,,,,,,,Lotus,Trace Esports
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,nobody,3017,EDward Gaming,map,Sova,,136,14,17,2,-3,,,,,,,Lotus,Trace Esports
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,S1Mon,13768,EDward Gaming,map,Breach,,116,11,18,14,-7,,,,,,,Lotus,Trace Esports
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,heybay,4712,Trace Esports,map,Deadlock,,274,25,15,7,10,,,,,,,Bind,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,LuoK1ng,3045,Trace Esports,map,Brimstone,,197,18,18,8,0,,,,,,,Bind,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Kai,37494,Trace Esports,map,Vyse,,190,16,17,8,-1,,,,,,,Bind,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Biank,3021,Trace Esports,map,Fade,,187,14,17,8,-3,,,,,,,Bind,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,FengF,4770,Trace Esports,map,Raze,,179,15,19,0,-4,,,,,,,Bind,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,ZmjjKK,3520,EDward Gaming,map,Raze,,274,23,20,4,3,,,,,,,Bind,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,nobody,3017,EDward Gaming,map,Tejo,,221,21,16,8,5,,,,,,,Bind,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Smoggy,4742,EDward Gaming,map,Brimstone,,170,13,17,13,-4,,,,,,,Bind,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,S1Mon,13768,EDward Gaming,map,Kayo,,169,16,16,12,0,,,,,,,Bind,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,CHICHOO,15559,EDward Gaming,map,Vyse,,158,13,19,10,-6,,,,,,,Bind,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,LuoK1ng,3045,Trace Esports,map,Astra,,279,31,20,9,11,,,,,,,Abyss,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Kai,37494,Trace Esports,map,Jett,,219,25,22,2,3,,,,,,,Abyss,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Biank,3021,Trace Esports,map,Sova,,203,19,26,8,-7,,,,,,,Abyss,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,heybay,4712,Trace Esports,map,Kayo,,177,16,25,14,-9,,,,,,,Abyss,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,FengF,4770,Trace Esports,map,Cypher,,157,15,26,7,-11,,,,,,,Abyss,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,nobody,3017,EDward Gaming,map,Sova,,345,37,17,5,20,,,,,,,Abyss,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,CHICHOO,15559,EDward Gaming,map,Astra,,232,28,24,17,4,,,,,,,Abyss,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Smoggy,4742,EDward Gaming,map,Omen,,188,19,23,11,-4,,,,,,,Abyss,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,S1Mon,13768,EDward Gaming,map,Kayo,,157,18,21,14,-3,,,,,,,Abyss,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,ZmjjKK,3520,EDward Gaming,map,Jett,,155,17,21,4,-4,,,,,,,Abyss,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,heybay,4712,Trace Esports,map,Breach,,168,9,14,2,-5,,,,,,,Fracture,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,FengF,4770,Trace Esports,map,Vyse,,162,8,13,1,-5,,,,,,,Fracture,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,LuoK1ng,3045,Trace Esports,map,Brimstone,,143,7,15,8,-8,,,,,,,Fracture,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Kai,37494,Trace Esports,map,Neon,,111,5,15,2,-10,,,,,,,Fracture,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Biank,3021,Trace Esports,map,Sova,,77,2,14,4,-12,,,,,,,Fracture,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,ZmjjKK,3520,EDward Gaming,map,Neon,,378,21,9,3,12,,,,,,,Fracture,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,nobody,3017,EDward Gaming,map,Fade,,258,15,8,4,7,,,,,,,Fracture,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,CHICHOO,15559,EDward Gaming,map,Killjoy,,200,13,5,2,8,,,,,,,Fracture,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,Smoggy,4742,EDward Gaming,map,Brimstone,,195,13,4,9,9,,,,,,,Fracture,EDward Gaming
+430848,VCT 2025: China Kickoff,"Main Event: 
+						Grand Final",2025-01-25 04:00:00,TE,EDG,1 - 3,S1Mon,13768,EDward Gaming,map,Breach,,156,9,5,7,4,,,,,,,Fracture,EDward Gaming

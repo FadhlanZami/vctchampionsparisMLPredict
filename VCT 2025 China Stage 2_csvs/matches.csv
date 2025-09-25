@@ -1,0 +1,43 @@
+date,match_id,time,team1,score1,team2,score2,score,winner,status,week,stage
+"Thu, July 3, 2025",506930,4:30 PM,EDG,2,TEC,0,2-0,EDG,Completed,Week 1,Group Stage
+"Fri, July 4, 2025",506931,4:30 PM,BLG,2,TYL,0,2-0,BLG,Completed,Week 1,Group Stage
+"Sat, July 5, 2025",506932,2:30 PM,AG,1,XLG,2,1-2,XLG,Completed,Week 1,Group Stage
+"Sat, July 5, 2025",506933,5:15 PM,WOL,0,FPX,2,0-2,FPX,Completed,Week 1,Group Stage
+"Sun, July 6, 2025",506934,2:30 PM,DRG,2,Nova Esports,1,2-1,DRG,Completed,Week 1,Group Stage
+"Sun, July 6, 2025",506935,5:35 PM,JDG Esports,1,TE,2,1-2,TE,Completed,Week 1,Group Stage
+"Wed, July 16, 2025",506936,4:30 PM,TE,0,TYL,2,0-2,TYL,Completed,Week 2,Group Stage
+"Thu, July 17, 2025",506937,4:30 PM,FPX,2,Nova Esports,1,2-1,FPX,Completed,Week 2,Group Stage
+"Fri, July 18, 2025",506938,2:30 PM,AG,2,WOL,0,2-0,AG,Completed,Week 2,Group Stage
+"Fri, July 18, 2025",506939,4:30 PM,JDG Esports,1,BLG,2,1-2,BLG,Completed,Week 2,Group Stage
+"Sat, July 19, 2025",506940,2:30 PM,TYL,2,TEC,0,2-0,TYL,Completed,Week 2,Group Stage
+"Sat, July 19, 2025",506941,4:40 PM,TE,2,EDG,1,2-1,TE,Completed,Week 2,Group Stage
+"Sun, July 20, 2025",506942,2:30 PM,DRG,2,AG,1,2-1,DRG,Completed,Week 2,Group Stage
+"Sun, July 20, 2025",506943,5:40 PM,XLG,2,WOL,0,2-0,XLG,Completed,Week 2,Group Stage
+"Wed, July 23, 2025",506945,4:30 PM,TEC,0,BLG,2,0-2,BLG,Completed,Week 3,Group Stage
+"Thu, July 24, 2025",506946,4:30 PM,FPX,2,DRG,1,2-1,FPX,Completed,Week 3,Group Stage
+"Fri, July 25, 2025",506947,2:30 PM,Nova Esports,1,AG,2,1-2,AG,Completed,Week 3,Group Stage
+"Fri, July 25, 2025",506948,6:00 PM,TYL,0,EDG,2,0-2,EDG,Completed,Week 3,Group Stage
+"Sat, July 26, 2025",506949,2:30 PM,TEC,1,JDG Esports,2,1-2,JDG Esports,Completed,Week 3,Group Stage
+"Sat, July 26, 2025",506950,5:55 PM,BLG,1,TE,2,1-2,TE,Completed,Week 3,Group Stage
+"Sun, July 27, 2025",506951,2:30 PM,WOL,2,DRG,1,2-1,WOL,Completed,Week 3,Group Stage
+"Sun, July 27, 2025",506952,6:05 PM,XLG,2,FPX,0,2-0,XLG,Completed,Week 3,Group Stage
+"Thu, July 31, 2025",506953,2:30 PM,Nova Esports,0,XLG,2,0-2,XLG,Completed,Week 4,Group Stage
+"Thu, July 31, 2025",506954,4:30 PM,EDG,2,JDG Esports,1,2-1,EDG,Completed,Week 4,Group Stage
+"Fri, August 1, 2025",506955,2:30 PM,AG,2,FPX,0,2-0,AG,Completed,Week 4,Group Stage
+"Fri, August 1, 2025",506956,5:10 PM,TE,0,TEC,2,0-2,TEC,Completed,Week 4,Group Stage
+"Sat, August 2, 2025",506957,2:30 PM,Nova Esports,2,WOL,1,2-1,Nova Esports,Completed,Week 4,Group Stage
+"Sat, August 2, 2025",506958,5:50 PM,DRG,2,XLG,1,2-1,DRG,Completed,Week 4,Group Stage
+"Sun, August 3, 2025",506959,2:30 PM,TYL,2,JDG Esports,1,2-1,TYL,Completed,Week 4,Group Stage
+"Sun, August 3, 2025",506960,5:30 PM,BLG,2,EDG,0,2-0,BLG,Completed,Week 4,Group Stage
+"Sat, August 9, 2025",527577,2:30 PM,AG,0,TYL,2,0-2,TYL,Completed,Upper Quarterfinals,Playoffs
+"Sat, August 9, 2025",527576,4:50 PM,EDG,0,DRG,2,0-2,DRG,Completed,Upper Quarterfinals,Playoffs
+"Sun, August 10, 2025",527584,2:30 PM,AG,2,FPX,1,2-1,AG,Completed,Lower Round 1,Playoffs
+"Sun, August 10, 2025",527583,5:45 PM,EDG,2,TE,1,2-1,EDG,Completed,Lower Round 1,Playoffs
+"Wed, August 20, 2025",527580,2:30 PM,BLG,2,TYL,1,2-1,BLG,Completed,Upper Semifinals,Playoffs
+"Wed, August 20, 2025",527579,5:50 PM,XLG,1,DRG,2,1-2,DRG,Completed,Upper Semifinals,Playoffs
+"Thu, August 21, 2025",527585,2:30 PM,TYL,0,EDG,2,0-2,EDG,Completed,Lower Round 2,Playoffs
+"Thu, August 21, 2025",527586,4:40 PM,XLG,2,AG,1,2-1,XLG,Completed,Lower Round 2,Playoffs
+"Fri, August 22, 2025",527581,2:30 PM,DRG,2,BLG,1,2-1,DRG,Completed,Upper Final,Playoffs
+"Fri, August 22, 2025",527587,6:10 PM,EDG,2,XLG,0,2-0,EDG,Completed,Lower Round 3,Playoffs
+"Sat, August 23, 2025",527588,2:30 PM,BLG,3,EDG,1,3-1,BLG,Completed,Lower Final,Playoffs
+"Sun, August 24, 2025",527582,2:30 PM,DRG,1,BLG,3,1-3,BLG,Completed,Grand Final,Playoffs

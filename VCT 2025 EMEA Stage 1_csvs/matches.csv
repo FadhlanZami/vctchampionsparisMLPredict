@@ -1,0 +1,43 @@
+date,match_id,time,team1,score1,team2,score2,score,winner,status,week,stage
+"Wed, March 26, 2025",459826,9:30 PM,VIT,2,GX,0,2-0,VIT,Completed,Week 1,Group Stage
+"Wed, March 26, 2025",459827,11:45 PM,BBL,2,KC,1,2-1,BBL,Completed,Week 1,Group Stage
+"Thu, March 27, 2025",459828,9:30 PM,TH,2,APK,1,2-1,TH,Completed,Week 1,Group Stage
+"Fri, March 28, 2025",459829,12:45 AM,FUT,2,KOI,0,2-0,FUT,Completed,Week 1,Group Stage
+"Fri, March 28, 2025",459830,9:30 PM,FNC,2,NAVI,0,2-0,FNC,Completed,Week 1,Group Stage
+"Sat, March 29, 2025",459831,12:00 AM,TL,1,GM,2,1-2,GM,Completed,Week 1,Group Stage
+"Wed, April 2, 2025",459832,8:30 PM,TL,2,BBL,1,2-1,TL,Completed,Week 2,Group Stage
+"Wed, April 2, 2025",459833,11:20 PM,APK,1,NAVI,2,1-2,NAVI,Completed,Week 2,Group Stage
+"Thu, April 3, 2025",459834,8:30 PM,FUT,2,GM,1,2-1,FUT,Completed,Week 2,Group Stage
+"Thu, April 3, 2025",459835,11:55 PM,TH,2,GX,1,2-1,TH,Completed,Week 2,Group Stage
+"Fri, April 4, 2025",459836,8:30 PM,VIT,1,FNC,2,1-2,FNC,Completed,Week 2,Group Stage
+"Sat, April 5, 2025",459837,12:40 AM,KOI,0,KC,2,0-2,KC,Completed,Week 2,Group Stage
+"Wed, April 9, 2025",459839,8:30 PM,KOI,0,BBL,2,0-2,BBL,Completed,Week 3,Group Stage
+"Wed, April 9, 2025",459840,10:45 PM,NAVI,2,GX,1,2-1,NAVI,Completed,Week 3,Group Stage
+"Thu, April 10, 2025",459841,8:30 PM,TL,2,FUT,0,2-0,TL,Completed,Week 3,Group Stage
+"Thu, April 10, 2025",459842,10:20 PM,VIT,0,TH,2,0-2,TH,Completed,Week 3,Group Stage
+"Fri, April 11, 2025",459843,8:30 PM,APK,0,FNC,2,0-2,FNC,Completed,Week 3,Group Stage
+"Fri, April 11, 2025",459844,11:30 PM,KC,2,GM,0,2-0,KC,Completed,Week 3,Group Stage
+"Wed, April 16, 2025",459845,8:30 PM,VIT,2,APK,0,2-0,VIT,Completed,Week 4,Group Stage
+"Wed, April 16, 2025",459846,10:50 PM,TL,2,KOI,0,2-0,TL,Completed,Week 4,Group Stage
+"Thu, April 17, 2025",459847,8:30 PM,GM,0,BBL,2,0-2,BBL,Completed,Week 4,Group Stage
+"Thu, April 17, 2025",459848,10:40 PM,GX,1,FNC,2,1-2,FNC,Completed,Week 4,Group Stage
+"Fri, April 18, 2025",459849,8:30 PM,KC,1,FUT,2,1-2,FUT,Completed,Week 4,Group Stage
+"Sat, April 19, 2025",459850,12:50 AM,NAVI,0,TH,2,0-2,TH,Completed,Week 4,Group Stage
+"Wed, April 23, 2025",459852,8:30 PM,BBL,2,FUT,0,2-0,BBL,Completed,Week 5,Group Stage
+"Thu, April 24, 2025",459853,12:30 AM,GX,2,APK,0,2-0,GX,Completed,Week 5,Group Stage
+"Thu, April 24, 2025",459854,8:30 PM,GM,1,KOI,2,1-2,KOI,Completed,Week 5,Group Stage
+"Thu, April 24, 2025",459855,11:35 PM,VIT,0,NAVI,2,0-2,NAVI,Completed,Week 5,Group Stage
+"Fri, May 2, 2025",459856,8:30 PM,TL,2,KC,1,2-1,TL,Completed,Week 5,Group Stage
+"Fri, May 2, 2025",459857,11:00 PM,FNC,0,TH,2,0-2,TH,Completed,Week 5,Group Stage
+"Thu, May 8, 2025",482503,8:30 PM,BBL,2,NAVI,0,2-0,BBL,Completed,Upper Round 1,Playoffs
+"Thu, May 8, 2025",482504,11:30 PM,FNC,2,FUT,0,2-0,FNC,Completed,Upper Round 1,Playoffs
+"Fri, May 9, 2025",482505,8:30 PM,NAVI,2,KC,1,2-1,NAVI,Completed,Lower Round 1,Playoffs
+"Sat, May 10, 2025",482506,12:35 AM,FUT,2,VIT,0,2-0,FUT,Completed,Lower Round 1,Playoffs
+"Sat, May 10, 2025",482507,8:30 PM,TH,2,BBL,0,2-0,TH,Completed,Upper Semifinals,Playoffs
+"Sat, May 10, 2025",482508,10:55 PM,TL,1,FNC,2,1-2,FNC,Completed,Upper Semifinals,Playoffs
+"Sun, May 11, 2025",482510,8:30 PM,BBL,2,FUT,1,2-1,BBL,Completed,Lower Round 2,Playoffs
+"Mon, May 12, 2025",482509,12:15 AM,TL,2,NAVI,1,2-1,TL,Completed,Lower Round 2,Playoffs
+"Fri, May 16, 2025",482515,8:30 PM,TH,0,FNC,2,0-2,FNC,Completed,Upper Final,Playoffs
+"Fri, May 16, 2025",482511,10:50 PM,TL,2,BBL,1,2-1,TL,Completed,Lower Round 3,Playoffs
+"Sat, May 17, 2025",482512,9:30 PM,TH,3,TL,0,3-0,TH,Completed,Lower Final,Playoffs
+"Sun, May 18, 2025",482513,9:30 PM,FNC,3,TH,0,3-0,FNC,Completed,Grand Final,Playoffs
