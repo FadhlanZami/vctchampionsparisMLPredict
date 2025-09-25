@@ -58,7 +58,7 @@ DATA_PATH = r"C:\path\to\your\vct\data"
 
 2. **Run the model**:
 ```python
-python vct_predictor.py
+python MLchamps_optimized.py
 ```
 
 3. **Use the interactive menu** to:
